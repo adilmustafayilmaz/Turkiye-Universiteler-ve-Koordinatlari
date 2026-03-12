@@ -1,0 +1,3855 @@
+{
+  "toplam_universite_sayisi": 205,
+  "sehirler": {
+    "Adana": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.atu.edu.tr",
+          "adres": "Balcalı Mahallesi, Çatalan Caddesi No:201/1 01250 Sarıçam/ADANA",
+          "koordinat": {
+            "lat": "37.0433395",
+            "lon": "35.3870303",
+            "boundingbox": {
+              "south": "37.0345548",
+              "north": "37.0518506",
+              "west": "35.3790665",
+              "east": "35.3934485"
+            },
+            "sorgu": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ, Adana, Türkiye"
+          }
+        },
+        {
+          "ad": "ÇUKUROVA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.cu.edu.tr",
+          "adres": "Çukurova Üniversitesi Rektörlüğü 01330 Balcalı, Sarıçam / ADANA",
+          "koordinat": {
+            "lat": "37.0500064",
+            "lon": "35.3573623",
+            "boundingbox": {
+              "south": "37.0344066",
+              "north": "37.0656591",
+              "west": "35.3377793",
+              "east": "35.3760775"
+            },
+            "sorgu": "ÇUKUROVA ÜNİVERSİTESİ, Adana, Türkiye"
+          }
+        }
+      ]
+    },
+    "Adıyaman": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ADIYAMAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.adiyaman.edu.tr/",
+          "adres": "Adıyaman Üniversitesi, Altınşehir Mh. 3005 Sokak No:13 02040   ADIYAMAN",
+          "koordinat": {
+            "lat": "37.7472038",
+            "lon": "38.2278524",
+            "boundingbox": {
+              "south": "37.7424598",
+              "north": "37.7521317",
+              "west": "38.2165754",
+              "east": "38.2335911"
+            },
+            "sorgu": "ADIYAMAN ÜNİVERSİTESİ, Adıyaman, Türkiye"
+          }
+        }
+      ]
+    },
+    "Afyonkarahisar": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "AFYON KOCATEPE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.aku.edu.tr",
+          "adres": "Afyon Kocatepe Üniversitesi Rektörlüğü\nANS Kampusü Gazlıgöl Yolu Üzeri\nAFYONKARAHİSAR",
+          "koordinat": {
+            "lat": "38.8120926",
+            "lon": "30.5357034",
+            "boundingbox": {
+              "south": "38.8120426",
+              "north": "38.8121426",
+              "west": "30.5356534",
+              "east": "30.5357534"
+            },
+            "sorgu": "AFYON KOCATEPE ÜNİVERSİTESİ, Afyonkarahisar, Türkiye"
+          }
+        },
+        {
+          "ad": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.afsu.edu.tr",
+          "adres": "Zafer Sağlık Külliyesi\nDörtyol Mah. 2078.Sok No:3\nAFYONKARAHİSAR",
+          "koordinat": {
+            "lat": "38.7849573",
+            "lon": "30.4658548",
+            "boundingbox": {
+              "south": "38.7808863",
+              "north": "38.7883373",
+              "west": "30.4601137",
+              "east": "30.4723168"
+            },
+            "sorgu": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ, Afyonkarahisar, Türkiye"
+          }
+        }
+      ]
+    },
+    "Aksaray": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "AKSARAY ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.aksaray.edu.tr",
+          "adres": "Bahçesaray Mah.68100 AKSARAY",
+          "koordinat": {
+            "lat": "38.3313453",
+            "lon": "33.9923960",
+            "boundingbox": {
+              "south": "38.3159191",
+              "north": "38.3466547",
+              "west": "33.9759707",
+              "east": "34.0088706"
+            },
+            "sorgu": "AKSARAY ÜNİVERSİTESİ, Aksaray, Türkiye"
+          }
+        }
+      ]
+    },
+    "Amasya": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "AMASYA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.amasya.edu.tr",
+          "adres": "Akbilek Mah. Hakimiyet cad. Milli Hakimiyet Yerleşkesi No:4/3 PK: 05100 Merkez/AMASYA",
+          "koordinat": {
+            "lat": "40.6545211",
+            "lon": "35.8057837",
+            "boundingbox": {
+              "south": "40.6532140",
+              "north": "40.6557385",
+              "west": "35.8045856",
+              "east": "35.8066788"
+            },
+            "sorgu": "AMASYA ÜNİVERSİTESİ, Amasya, Türkiye"
+          }
+        }
+      ]
+    },
+    "Ankara": {
+      "universite_sayisi": 21,
+      "universiteler": [
+        {
+          "ad": "ANKARA BİLİM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.ankarabilim.edu.tr",
+          "adres": "Çamlıca Mah.Anadolu Bulv.No:16A/1 Yenimahalle Ankara",
+          "koordinat": {
+            "lat": "39.9522288",
+            "lon": "32.7719858",
+            "boundingbox": {
+              "south": "39.9520748",
+              "north": "39.9524394",
+              "west": "32.7717271",
+              "east": "32.7722299"
+            },
+            "sorgu": "ANKARA BİLİM ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "https://hacibayram.edu.tr",
+          "adres": "Ankara Hacı Bayram Veli Üniversitesi Yüce Tepe Mahallesi 85.Cadde No.8 06570 Çankaya /ANKARA",
+          "koordinat": {
+            "lat": "39.9425385",
+            "lon": "32.8187847",
+            "boundingbox": {
+              "south": "39.9413358",
+              "north": "39.9433225",
+              "west": "32.8174529",
+              "east": "32.8201466"
+            },
+            "sorgu": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "ANKARA MEDİPOL ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.ankaramedipol.edu.tr",
+          "adres": "Hacı Bayram Mahallesi, Talatpaşa Blv. No:2 06050 Altındağ/Ankara",
+          "koordinat": {
+            "lat": "39.9326584",
+            "lon": "32.8462478",
+            "boundingbox": {
+              "south": "39.9321199",
+              "north": "39.9331885",
+              "west": "32.8454495",
+              "east": "32.8470526"
+            },
+            "sorgu": "ANKARA MEDİPOL ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.mgu.edu.tr",
+          "adres": "Yukarı Dikmen Mah. Turan Güneş Bul. Neşet Ertaş Cad. No:4 Oran Ankara",
+          "koordinat": {
+            "lat": "39.8581269",
+            "lon": "32.8456266",
+            "boundingbox": {
+              "south": "39.8564596",
+              "north": "39.8597761",
+              "west": "32.8444195",
+              "east": "32.8476539"
+            },
+            "sorgu": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.asbu.edu.tr/",
+          "adres": "Hükümet Meydanı No: 2 Ulus/ANKARA",
+          "koordinat": {
+            "lat": "39.9433893",
+            "lon": "32.8557747",
+            "boundingbox": {
+              "south": "39.9423340",
+              "north": "39.9444637",
+              "west": "32.8547085",
+              "east": "32.8570555"
+            },
+            "sorgu": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "ANKARA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ankara.edu.tr",
+          "adres": "Ankara Üniversitesi Rektörlüğü Tandoğan/ANKARA",
+          "koordinat": {
+            "lat": "40.1311453",
+            "lon": "32.9512024",
+            "boundingbox": {
+              "south": "40.1249629",
+              "north": "40.1373072",
+              "west": "32.9367280",
+              "east": "32.9657591"
+            },
+            "sorgu": "ANKARA ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.aybu.edu.tr",
+          "adres": "Ankara Yıldırım Beyazıt Üniversitesi Esenboğa Külliyesi Dumlupınar Mahallesi Çubuk/Ankara",
+          "koordinat": {
+            "lat": "40.1311453",
+            "lon": "32.9512024",
+            "boundingbox": {
+              "south": "40.1249629",
+              "north": "40.1373072",
+              "west": "32.9367280",
+              "east": "32.9657591"
+            },
+            "sorgu": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "ATILIM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.atilim.edu.tr",
+          "adres": "Atılım Üniversitesi Kızılcaşar Mah. İncek Kampüsü Gölbaşı/İncek/ANKARA",
+          "koordinat": {
+            "lat": "39.8165054",
+            "lon": "32.7274670",
+            "boundingbox": {
+              "south": "39.8159668",
+              "north": "39.8165136",
+              "west": "32.7264254",
+              "east": "32.7284399"
+            },
+            "sorgu": "ATILIM ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "BAŞKENT ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.baskent.edu.tr",
+          "adres": "Bağlıca Kampüsü Fatih Sultan Mahallesi\nEskişehir Yolu 18.km TR 06790\nEtimesgut Ankara",
+          "koordinat": {
+            "lat": "39.8875015",
+            "lon": "32.6548105",
+            "boundingbox": {
+              "south": "39.8842644",
+              "north": "39.8904309",
+              "west": "32.6500254",
+              "east": "32.6591455"
+            },
+            "sorgu": "BAŞKENT ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "ÇANKAYA ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.cankaya.edu.tr/",
+          "adres": "Çankaya Üniversitesi  Merkez Kampüs : Eskişehir Yolu 29. Km Yukarıyurtçu Mahallesi, Mimar Sinan Caddesi No:4, 06790, Etimesgut / ANKARA",
+          "koordinat": {
+            "lat": "39.8201935",
+            "lon": "32.5626928",
+            "boundingbox": {
+              "south": "39.8161717",
+              "north": "39.8245992",
+              "west": "32.5567553",
+              "east": "32.5674755"
+            },
+            "sorgu": "ÇANKAYA ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "GAZİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://gazi.edu.tr/",
+          "adres": "Gazi Üniversitesi Rektörlüğü 06500 Teknikokullar / Ankara",
+          "koordinat": {
+            "lat": "39.9395363",
+            "lon": "32.8205416",
+            "boundingbox": {
+              "south": "39.9365901",
+              "north": "39.9427825",
+              "west": "32.8149877",
+              "east": "32.8247451"
+            },
+            "sorgu": "GAZİ ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "HACETTEPE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://hacettepe.edu.tr",
+          "adres": "Hacettepe Üniversitesi Rektörlüğü Sıhhıye/ANKARA",
+          "koordinat": {
+            "lat": "39.8653060",
+            "lon": "32.7413222",
+            "boundingbox": {
+              "south": "39.8652560",
+              "north": "39.8653560",
+              "west": "32.7412722",
+              "east": "32.7413722"
+            },
+            "sorgu": "HACETTEPE ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.bilkent.edu.tr/",
+          "adres": "Üniversiteler Mahallesi 1609 Sokak No:10 06800 Bilkent / Ankara",
+          "koordinat": {
+            "lat": "39.8704691",
+            "lon": "32.7539193",
+            "boundingbox": {
+              "south": "39.8595586",
+              "north": "39.8811728",
+              "west": "32.7414833",
+              "east": "32.7657834"
+            },
+            "sorgu": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "LOKMAN HEKİM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.lokmanhekim.edu.tr",
+          "adres": "Söğütözü Mah. 2179. Cad. No:6 Çankaya Ankara",
+          "koordinat": {
+            "lat": "39.9111072",
+            "lon": "32.7875853",
+            "boundingbox": {
+              "south": "39.9108350",
+              "north": "39.9113794",
+              "west": "32.7873853",
+              "east": "32.7877853"
+            },
+            "sorgu": "LOKMAN HEKİM ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.metu.edu.tr",
+          "adres": "Orta Doğu Teknik Üniversitesi Üniversiteler Mah.Dumlupınar Blv.No:1 06800 Çankaya Ankara/TÜRKİYE",
+          "koordinat": {
+            "lat": "39.8755074",
+            "lon": "32.7855305",
+            "boundingbox": {
+              "south": "39.8428662",
+              "north": "39.9082696",
+              "west": "32.7649024",
+              "east": "32.8117953"
+            },
+            "sorgu": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "OSTİM TEKNİK ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.ostimteknik.edu.tr",
+          "adres": "OSTİM Teknik Üniversitesi OSTİM, 06374 Ankara",
+          "koordinat": {
+            "lat": "39.9817015",
+            "lon": "32.7391531",
+            "boundingbox": {
+              "south": "39.9816515",
+              "north": "39.9817515",
+              "west": "32.7391031",
+              "east": "32.7392031"
+            },
+            "sorgu": "OSTİM TEKNİK ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "TED ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.tedu.edu.tr",
+          "adres": "TED Üniversitesi, Ziya Gökalp Caddesi No.48 06420, Kolej Çankaya ANKARA",
+          "koordinat": {
+            "lat": "39.9237308",
+            "lon": "32.8610022",
+            "boundingbox": {
+              "south": "39.9221376",
+              "north": "39.9253181",
+              "west": "32.8602408",
+              "east": "32.8624618"
+            },
+            "sorgu": "TED ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.etu.edu.tr",
+          "adres": "SÖĞÜTÖZÜ CADDESİ NO:43 ÇANKAYA/ANKARA",
+          "koordinat": {
+            "lat": "39.9200738",
+            "lon": "32.7985899",
+            "boundingbox": {
+              "south": "39.9179589",
+              "north": "39.9222788",
+              "west": "32.7961797",
+              "east": "32.8031454"
+            },
+            "sorgu": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "TÜRK HAVA KURUMU ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.thk.edu.tr",
+          "adres": "Bahçekapı Mahallesi Okul Sokak No:11 Etimesgut / ANKARA",
+          "koordinat": {
+            "lat": "39.9459329",
+            "lon": "32.6897428",
+            "boundingbox": {
+              "south": "39.9429398",
+              "north": "39.9491139",
+              "west": "32.6843081",
+              "east": "32.6966909"
+            },
+            "sorgu": "TÜRK HAVA KURUMU ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "UFUK ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.ufuk.edu.tr",
+          "adres": "Ufuk Üniversitesi Rektörlüğü  Kızılcaşar Mahallesi İncek Bulvarı 06836 İncek/Gölbaşı/ANKARA",
+          "koordinat": {
+            "lat": "39.9104060",
+            "lon": "32.8150120",
+            "boundingbox": {
+              "south": "39.9103560",
+              "north": "39.9104560",
+              "west": "32.8149620",
+              "east": "32.8150620"
+            },
+            "sorgu": "UFUK ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        },
+        {
+          "ad": "YÜKSEK İHTİSAS ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "Yüksek İhtisas Üniversitesi",
+          "adres": "İşçi blokları mahallesi 1505. sokak Çankaya/ANKARA",
+          "koordinat": {
+            "lat": "39.8900048",
+            "lon": "32.8007112",
+            "boundingbox": {
+              "south": "39.8898631",
+              "north": "39.8901464",
+              "west": "32.8003889",
+              "east": "32.8010335"
+            },
+            "sorgu": "YÜKSEK İHTİSAS ÜNİVERSİTESİ, Ankara, Türkiye"
+          }
+        }
+      ]
+    },
+    "Antalya": {
+      "universite_sayisi": 5,
+      "universiteler": [
+        {
+          "ad": "AKDENİZ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.akdeniz.edu.tr",
+          "adres": "Akdeniz Üniversitesi Kampüs Antalya",
+          "koordinat": {
+            "lat": "36.8938473",
+            "lon": "30.6508866",
+            "boundingbox": {
+              "south": "36.8859776",
+              "north": "36.9011237",
+              "west": "30.6341504",
+              "east": "30.6650635"
+            },
+            "sorgu": "AKDENİZ ÜNİVERSİTESİ, Antalya, Türkiye"
+          }
+        },
+        {
+          "ad": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.alanya.edu.tr/",
+          "adres": "Kestel Mahallesi Üniversite Caddesi No:80 Alanya/ANTALYA",
+          "koordinat": {
+            "lat": "36.5265392",
+            "lon": "32.0844180",
+            "boundingbox": {
+              "south": "36.5242963",
+              "north": "36.5294874",
+              "west": "32.0811873",
+              "east": "32.0864495"
+            },
+            "sorgu": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ, Antalya, Türkiye"
+          }
+        },
+        {
+          "ad": "ALANYA ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.alanyauniversity.edu.tr",
+          "adres": "Cikcilli Beldesi, Saraybeleni Mahallesi, Saraybeleni Cad. No:7, PK 80 07400, Alanya, ANTALYA",
+          "koordinat": {
+            "lat": "36.5265392",
+            "lon": "32.0844180",
+            "boundingbox": {
+              "south": "36.5242963",
+              "north": "36.5294874",
+              "west": "32.0811873",
+              "east": "32.0864495"
+            },
+            "sorgu": "ALANYA ÜNİVERSİTESİ, Antalya, Türkiye"
+          }
+        },
+        {
+          "ad": "ANTALYA BELEK ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.belek.edu.tr",
+          "adres": "Kadriye Mah Celal Bayar CAd No:5-6 Serik-Antalya 07525",
+          "koordinat": {
+            "lat": "36.8846348",
+            "lon": "31.0002012",
+            "boundingbox": {
+              "south": "36.8826041",
+              "north": "36.8860808",
+              "west": "30.9984284",
+              "east": "31.0019031"
+            },
+            "sorgu": "ANTALYA BELEK ÜNİVERSİTESİ, Antalya, Türkiye"
+          }
+        },
+        {
+          "ad": "ANTALYA BİLİM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.antalya.edu.tr/",
+          "adres": "Çıplaklı Mah. Akdeniz Bulvarı No:290/A Döşemealtı / ANTALYA",
+          "koordinat": {
+            "lat": "37.0525596",
+            "lon": "30.6251473",
+            "boundingbox": {
+              "south": "37.0504039",
+              "north": "37.0544244",
+              "west": "30.6199074",
+              "east": "30.6300564"
+            },
+            "sorgu": "ANTALYA BİLİM ÜNİVERSİTESİ, Antalya, Türkiye"
+          }
+        }
+      ]
+    },
+    "Ardahan": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ARDAHAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ardahan.edu.tr",
+          "adres": "Ardahan Üniversitesi Yenisey Kampüsü, Rektörlük Hizmet Binası, Çamlıçatak Mevkii, 75000, Merkez/Ardahan",
+          "koordinat": {
+            "lat": "41.1324296",
+            "lon": "42.7809261",
+            "boundingbox": {
+              "south": "41.1263400",
+              "north": "41.1388671",
+              "west": "42.7699707",
+              "east": "42.7919071"
+            },
+            "sorgu": "ARDAHAN ÜNİVERSİTESİ, Ardahan, Türkiye"
+          }
+        }
+      ]
+    },
+    "Artvin": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ARTVİN ÇORUH ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.artvin.edu.tr",
+          "adres": "Artvin Çoruh Üniversitesi Rektörlüğü Fidanlık Mah.Kapı Nu.110 08000 Seyitler Yerleşkesi-ARTVİN",
+          "koordinat": {
+            "lat": "41.1851034",
+            "lon": "41.8323781",
+            "boundingbox": {
+              "south": "41.1841780",
+              "north": "41.1856160",
+              "west": "41.8306744",
+              "east": "41.8339865"
+            },
+            "sorgu": "ARTVİN ÇORUH ÜNİVERSİTESİ, Artvin, Türkiye"
+          }
+        }
+      ]
+    },
+    "Aydın": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.adu.edu.tr",
+          "adres": "AYTEPE MEVKİ AYDIN",
+          "koordinat": {
+            "lat": "37.8582677",
+            "lon": "27.8530947",
+            "boundingbox": {
+              "south": "37.8507563",
+              "north": "37.8642422",
+              "west": "27.8481315",
+              "east": "27.8638439"
+            },
+            "sorgu": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ, Aydın, Türkiye"
+          }
+        }
+      ]
+    },
+    "Ağrı": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.agri.edu.tr",
+          "adres": "Erzurum yolu  4 km 04100 Merkez / AĞRI",
+          "koordinat": {
+            "lat": "39.7228666",
+            "lon": "42.9934377",
+            "boundingbox": {
+              "south": "39.7150204",
+              "north": "39.7306691",
+              "west": "42.9855794",
+              "east": "43.0015270"
+            },
+            "sorgu": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ, Ağrı, Türkiye"
+          }
+        }
+      ]
+    },
+    "Balıkesir": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "BALIKESİR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.balikesir.edu.tr",
+          "adres": "Balıkesir Üniversitesi Çağış Yerleşkesi (Bigadiç yolu üzeri 17. km) 10145, BALIKESİR",
+          "koordinat": {
+            "lat": "39.5418043",
+            "lon": "28.0074147",
+            "boundingbox": {
+              "south": "39.5417543",
+              "north": "39.5418543",
+              "west": "28.0073647",
+              "east": "28.0074647"
+            },
+            "sorgu": "BALIKESİR ÜNİVERSİTESİ, Balıkesir, Türkiye"
+          }
+        },
+        {
+          "ad": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.bandirma.edu.tr",
+          "adres": "Yeni Mh. Şehit Astsubay Mustafa Soner Varlık Cd. No:77 Bandırma/BALIKESİR",
+          "koordinat": {
+            "lat": "40.3351708",
+            "lon": "27.9366561",
+            "boundingbox": {
+              "south": "40.3305511",
+              "north": "40.3398104",
+              "west": "27.9316881",
+              "east": "27.9450798"
+            },
+            "sorgu": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ, Balıkesir, Türkiye"
+          }
+        }
+      ]
+    },
+    "Bartın": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BARTIN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.bartin.edu.tr/",
+          "adres": "Bartın Üniversitesi Rektörlüğü Merkez/BARTIN",
+          "koordinat": {
+            "lat": "41.6000530",
+            "lon": "32.3458559",
+            "boundingbox": {
+              "south": "41.5987683",
+              "north": "41.6017843",
+              "west": "32.3435032",
+              "east": "32.3493134"
+            },
+            "sorgu": "BARTIN ÜNİVERSİTESİ, Bartın, Türkiye"
+          }
+        }
+      ]
+    },
+    "Batman": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BATMAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.batman.edu.tr",
+          "adres": "Batı Raman 72100 Batman, Türkiye",
+          "koordinat": {
+            "lat": "37.7823643",
+            "lon": "41.0688285",
+            "boundingbox": {
+              "south": "37.7670212",
+              "north": "37.7980434",
+              "west": "41.0539918",
+              "east": "41.0793548"
+            },
+            "sorgu": "BATMAN ÜNİVERSİTESİ, Batman, Türkiye"
+          }
+        }
+      ]
+    },
+    "Bayburt": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BAYBURT ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "https://bayburt.edu.tr",
+          "adres": "Dede Korkut Külliyesi 69000 / BAYBURT",
+          "koordinat": {
+            "lat": "40.2505534",
+            "lon": "40.1858072",
+            "boundingbox": {
+              "south": "40.2469271",
+              "north": "40.2545075",
+              "west": "40.1743434",
+              "east": "40.1972499"
+            },
+            "sorgu": "BAYBURT ÜNİVERSİTESİ, Bayburt, Türkiye"
+          }
+        }
+      ]
+    },
+    "Bilecik": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.bilecik.edu.tr/",
+          "adres": "Bilecik Şeyh Edebali Üniversitesi Rektörlüğü 11210 Merkez Bilecik",
+          "koordinat": {
+            "lat": "40.1900369",
+            "lon": "29.9668186",
+            "boundingbox": {
+              "south": "40.1855443",
+              "north": "40.1944488",
+              "west": "29.9618316",
+              "east": "29.9698535"
+            },
+            "sorgu": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ, Bilecik, Türkiye"
+          }
+        }
+      ]
+    },
+    "Bingöl": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BİNGÖL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.bingol.edu.tr",
+          "adres": "Selahaddin-i Eyyübi Mah. Üniversite Cad. No:1 BİNGÖL",
+          "koordinat": {
+            "lat": "38.9008748",
+            "lon": "40.4854983",
+            "boundingbox": {
+              "south": "38.8958068",
+              "north": "38.9059742",
+              "west": "40.4737011",
+              "east": "40.4968082"
+            },
+            "sorgu": "BİNGÖL ÜNİVERSİTESİ, Bingöl, Türkiye"
+          }
+        }
+      ]
+    },
+    "Bitlis": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BİTLİS EREN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.beu.edu.tr",
+          "adres": "Rahva Yerleşkesi Beş Minare Mah. Ahmet Eren Bulvarı 13100 Merkez / Bitlis",
+          "koordinat": {
+            "lat": "38.4814015",
+            "lon": "42.1582309",
+            "boundingbox": {
+              "south": "38.4747443",
+              "north": "38.4879932",
+              "west": "42.1518858",
+              "east": "42.1664287"
+            },
+            "sorgu": "BİTLİS EREN ÜNİVERSİTESİ, Bitlis, Türkiye"
+          }
+        }
+      ]
+    },
+    "Bolu": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ibu.edu.tr/",
+          "adres": "Abant İzzet Baysal Üniversitesi Gölköy Kampüsü 14280 BOLU",
+          "koordinat": {
+            "lat": "40.7384598",
+            "lon": "31.6017635",
+            "boundingbox": {
+              "south": "40.7382600",
+              "north": "40.7386595",
+              "west": "31.6015654",
+              "east": "31.6019616"
+            },
+            "sorgu": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ, Bolu, Türkiye"
+          }
+        }
+      ]
+    },
+    "Burdur": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.mehmetakif.edu.tr",
+          "adres": "İstiklal Yerleşkesi BURDUR",
+          "koordinat": {
+            "lat": "37.6846295",
+            "lon": "30.3371963",
+            "boundingbox": {
+              "south": "37.6731324",
+              "north": "37.6961701",
+              "west": "30.3180583",
+              "east": "30.3506074"
+            },
+            "sorgu": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ, Burdur, Türkiye"
+          }
+        }
+      ]
+    },
+    "Bursa": {
+      "universite_sayisi": 3,
+      "universiteler": [
+        {
+          "ad": "BURSA TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://btu.edu.tr/",
+          "adres": "Mimar Sinan Mahallesi Mimar Sinan Bulvarı Eflak Caddesi No:177 16310 Yıldırım/BURSA",
+          "koordinat": {
+            "lat": "40.1887444",
+            "lon": "29.1309241",
+            "boundingbox": {
+              "south": "40.1865274",
+              "north": "40.1914581",
+              "west": "29.1298277",
+              "east": "29.1319613"
+            },
+            "sorgu": "BURSA TEKNİK ÜNİVERSİTESİ, Bursa, Türkiye"
+          }
+        },
+        {
+          "ad": "BURSA ULUDAĞ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.uludag.edu.tr/",
+          "adres": "Görükle Kampusu 16059 Nilüfer/BURSA",
+          "koordinat": {
+            "lat": "40.2389670",
+            "lon": "28.8697527",
+            "boundingbox": {
+              "south": "40.2165725",
+              "north": "40.2609608",
+              "west": "28.8466801",
+              "east": "28.8906118"
+            },
+            "sorgu": "BURSA ULUDAĞ ÜNİVERSİTESİ, Bursa, Türkiye"
+          }
+        },
+        {
+          "ad": "MUDANYA ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "https://mudanya.edu.tr",
+          "adres": "Çağrışan Mah. 2029 Sk. No:2 16265 Mudanya/Bursa",
+          "koordinat": {
+            "lat": "40.3004336",
+            "lon": "28.9476328",
+            "boundingbox": {
+              "south": "40.2999310",
+              "north": "40.3011000",
+              "west": "28.9467376",
+              "east": "28.9482397"
+            },
+            "sorgu": "MUDANYA ÜNİVERSİTESİ, Bursa, Türkiye"
+          }
+        }
+      ]
+    },
+    "Denizli": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "PAMUKKALE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.pau.edu.tr",
+          "adres": "Pamukkale Üniversitesi Rektörlüğü Kınıklı Yerleşkesi 20070 DENİZLİ",
+          "koordinat": {
+            "lat": "37.7392000",
+            "lon": "29.1014118",
+            "boundingbox": {
+              "south": "37.7348379",
+              "north": "37.7434813",
+              "west": "29.0914650",
+              "east": "29.1110708"
+            },
+            "sorgu": "PAMUKKALE ÜNİVERSİTESİ, Denizli, Türkiye"
+          }
+        }
+      ]
+    },
+    "Diyarbakır": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "DİCLE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.dicle.edu.tr",
+          "adres": "21280 Kıtılbil Mahallesi Sur / Diyarbakır",
+          "koordinat": {
+            "lat": "37.9044835",
+            "lon": "40.2749929",
+            "boundingbox": {
+              "south": "37.8875691",
+              "north": "37.9293270",
+              "west": "40.2599098",
+              "east": "40.2889976"
+            },
+            "sorgu": "DİCLE ÜNİVERSİTESİ, Diyarbakır, Türkiye"
+          }
+        }
+      ]
+    },
+    "Düzce": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "DÜZCE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.duzce.edu.tr/",
+          "adres": "Düzce Üniversitesi Rektörlüğü Genel Sekreterlik Beçi Kampüsü Merkez Düzce",
+          "koordinat": {
+            "lat": "40.9054622",
+            "lon": "31.1830343",
+            "boundingbox": {
+              "south": "40.9040317",
+              "north": "40.9068669",
+              "west": "31.1814587",
+              "east": "31.1846622"
+            },
+            "sorgu": "DÜZCE ÜNİVERSİTESİ, Düzce, Türkiye"
+          }
+        }
+      ]
+    },
+    "Edirne": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "TRAKYA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.trakya.edu.tr/",
+          "adres": "Trakya Üniversitesi Rektörlüğü 22030 Balkan Yerleşkesi / EDİRNE",
+          "koordinat": {
+            "lat": "41.6792713",
+            "lon": "26.5602629",
+            "boundingbox": {
+              "south": "41.6790487",
+              "north": "41.6794994",
+              "west": "26.5599680",
+              "east": "26.5605830"
+            },
+            "sorgu": "TRAKYA ÜNİVERSİTESİ, Edirne, Türkiye"
+          }
+        }
+      ]
+    },
+    "Elazığ": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "FIRAT ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.firat.edu.tr/",
+          "adres": "Fırat Üniversitesi Rektörlüğü 23119 ELAZIĞ",
+          "koordinat": {
+            "lat": "38.6837830",
+            "lon": "39.1875235",
+            "boundingbox": {
+              "south": "38.6718926",
+              "north": "38.6957688",
+              "west": "39.1737925",
+              "east": "39.2073082"
+            },
+            "sorgu": "FIRAT ÜNİVERSİTESİ, Elazığ, Türkiye"
+          }
+        }
+      ]
+    },
+    "Erzincan": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.erzincan.edu.tr",
+          "adres": "Erzincan Binali Yıldırım Üniversitesi Rektörlüğü  Yalnızbağ Yerleşkesi- Erzincan/Merkez",
+          "koordinat": {
+            "lat": "39.8055155",
+            "lon": "39.3763503",
+            "boundingbox": {
+              "south": "39.7981554",
+              "north": "39.8129471",
+              "west": "39.3679412",
+              "east": "39.3852189"
+            },
+            "sorgu": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ, Erzincan, Türkiye"
+          }
+        }
+      ]
+    },
+    "Erzurum": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "ATATÜRK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.atauni.edu.tr",
+          "adres": "Atatürk Üniversitesi Rektörlüğü Yakutiye/Erzurum",
+          "koordinat": {
+            "lat": "39.9024102",
+            "lon": "41.2316918",
+            "boundingbox": {
+              "south": "39.8817717",
+              "north": "39.9196723",
+              "west": "41.2011172",
+              "east": "41.2642027"
+            },
+            "sorgu": "ATATÜRK ÜNİVERSİTESİ, Erzurum, Türkiye"
+          }
+        },
+        {
+          "ad": "ERZURUM TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.erzurum.edu.tr/",
+          "adres": "ERZURUM TEKNİK ÜNİVERSİTESİ Ömer Nasuhi Bilmen Mah. Havaalanı Yolu Cad. No:53 YAKUTİYE/ERZURUM",
+          "koordinat": {
+            "lat": "39.9233115",
+            "lon": "41.2248762",
+            "boundingbox": {
+              "south": "39.9148428",
+              "north": "39.9322260",
+              "west": "41.2064749",
+              "east": "41.2429922"
+            },
+            "sorgu": "ERZURUM TEKNİK ÜNİVERSİTESİ, Erzurum, Türkiye"
+          }
+        }
+      ]
+    },
+    "Eskişehir": {
+      "universite_sayisi": 3,
+      "universiteler": [
+        {
+          "ad": "ANADOLU ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.anadolu.edu.tr/",
+          "adres": "Anadolu Üniversitesi Yunus Emre Kampusü, 26470 Tepebaşı/ESKİŞEHİR",
+          "koordinat": {
+            "lat": "39.7918989",
+            "lon": "30.5005231",
+            "boundingbox": {
+              "south": "39.7877292",
+              "north": "39.7960631",
+              "west": "30.4914533",
+              "east": "30.5099001"
+            },
+            "sorgu": "ANADOLU ÜNİVERSİTESİ, Eskişehir, Türkiye"
+          }
+        },
+        {
+          "ad": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ogu.edu.tr",
+          "adres": "Eskişehir Osmangazi Üniversitesi Meşelik Kampüsü Büyükdere Mahallesi Prof.Dr.Nabi AVCI Bulvarı No:4 26040 Eskişehir",
+          "koordinat": {
+            "lat": "39.7485483",
+            "lon": "30.4761351",
+            "boundingbox": {
+              "south": "39.7412843",
+              "north": "39.7558424",
+              "west": "30.4675220",
+              "east": "30.4934610"
+            },
+            "sorgu": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ, Eskişehir, Türkiye"
+          }
+        },
+        {
+          "ad": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "https://www.eskisehir.edu.tr/",
+          "adres": "Eskişehir Teknik Üniversitesi \nİki Eylül Kampüsü 26555 Tepebaşı/ESKİŞEHİR",
+          "koordinat": {
+            "lat": "39.8168591",
+            "lon": "30.5317448",
+            "boundingbox": {
+              "south": "39.8122822",
+              "north": "39.8205154",
+              "west": "30.5255607",
+              "east": "30.5391068"
+            },
+            "sorgu": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ, Eskişehir, Türkiye"
+          }
+        }
+      ]
+    },
+    "Gaziantep": {
+      "universite_sayisi": 4,
+      "universiteler": [
+        {
+          "ad": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.gibtu.edu.tr/",
+          "adres": "Beştepe Mah. 192090 Nolu Cadde 6/1 27010 Şahinbey/Gaziantep",
+          "koordinat": {
+            "lat": "36.9784394",
+            "lon": "37.3005375",
+            "boundingbox": {
+              "south": "36.9749938",
+              "north": "36.9813486",
+              "west": "37.2932497",
+              "east": "37.3074557"
+            },
+            "sorgu": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "GAZİANTEP ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.gantep.edu.tr",
+          "adres": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+          "koordinat": {
+            "lat": "37.0342314",
+            "lon": "37.3188392",
+            "boundingbox": {
+              "south": "37.0340311",
+              "north": "37.0344313",
+              "west": "37.3184619",
+              "east": "37.3192140"
+            },
+            "sorgu": "GAZİANTEP ÜNİVERSİTESİ, Gaziantep, Türkiye"
+          }
+        },
+        {
+          "ad": "HASAN KALYONCU ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.hku.edu.tr",
+          "adres": "Yeşilkent Mah. Havalimanı Yolu üzeri 8.km Şahinbey/GAZİANTEP",
+          "koordinat": {
+            "lat": "37.0058476",
+            "lon": "37.4377769",
+            "boundingbox": {
+              "south": "37.0004513",
+              "north": "37.0112259",
+              "west": "37.4335981",
+              "east": "37.4421292"
+            },
+            "sorgu": "HASAN KALYONCU ÜNİVERSİTESİ, Gaziantep, Türkiye"
+          }
+        },
+        {
+          "ad": "SANKO ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.sanko.edu.tr",
+          "adres": "İncilipınar Mah. Gazi Muhtar Paşa Bulv.                                               \nNo:36 27090 Şehitkamil/ GAZİANTEP",
+          "koordinat": {
+            "lat": "37.0724294",
+            "lon": "37.3678337",
+            "boundingbox": {
+              "south": "37.0723794",
+              "north": "37.0724794",
+              "west": "37.3677837",
+              "east": "37.3678837"
+            },
+            "sorgu": "SANKO ÜNİVERSİTESİ, Gaziantep, Türkiye"
+          }
+        }
+      ]
+    },
+    "Giresun": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "GİRESUN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.giresun.edu.tr/",
+          "adres": "Giresun Üniversitesi | Giresun",
+          "koordinat": {
+            "lat": "40.8980471",
+            "lon": "38.4379775",
+            "boundingbox": {
+              "south": "40.8965899",
+              "north": "40.8995534",
+              "west": "38.4360657",
+              "east": "38.4400340"
+            },
+            "sorgu": "GİRESUN ÜNİVERSİTESİ, Giresun, Türkiye"
+          }
+        }
+      ]
+    },
+    "Gümüşhane": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "GÜMÜŞHANE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.gumushane.edu.tr",
+          "adres": "Gümüşhane Üniversitesi Rektörlüğü\nBağlarbaşı Mh.\n29000, Merkez/GÜMÜŞHANE",
+          "koordinat": {
+            "lat": "40.4381838",
+            "lon": "39.5175457",
+            "boundingbox": {
+              "south": "40.4350278",
+              "north": "40.4415453",
+              "west": "39.5121119",
+              "east": "39.5214316"
+            },
+            "sorgu": "GÜMÜŞHANE ÜNİVERSİTESİ, Gümüşhane, Türkiye"
+          }
+        }
+      ]
+    },
+    "Hakkari": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "HAKKARİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.hakkari.edu.tr / www.hu.edu.tr",
+          "adres": "Merzan Mah. Küçük Sanayi Sitesi arkası Merkez/HAKKARİ",
+          "koordinat": {
+            "lat": "37.5720917",
+            "lon": "43.7537691",
+            "boundingbox": {
+              "south": "37.5699879",
+              "north": "37.5740686",
+              "west": "43.7514402",
+              "east": "43.7557170"
+            },
+            "sorgu": "HAKKARİ ÜNİVERSİTESİ, Hakkari, Türkiye"
+          }
+        }
+      ]
+    },
+    "Hatay": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.mku.edu.tr",
+          "adres": "Alahan Tayfur Sökmen Kampüsü Dış kapı no:35 Adres No:3330417886 Alahan/Antakya/Hatay",
+          "koordinat": {
+            "lat": "36.9093126",
+            "lon": "36.2283971",
+            "boundingbox": {
+              "south": "36.9084351",
+              "north": "36.9101005",
+              "west": "36.2252521",
+              "east": "36.2308654"
+            },
+            "sorgu": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ, Hatay, Türkiye"
+          }
+        },
+        {
+          "ad": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.iste.edu.tr",
+          "adres": "İskenderun Teknik Üniversitesi Rektörlüğü Merkez Kampüs 31200 \nİskenderun/HATAY",
+          "koordinat": {
+            "lat": "36.5779100",
+            "lon": "36.1513847",
+            "boundingbox": {
+              "south": "36.5724570",
+              "north": "36.5833556",
+              "west": "36.1472395",
+              "east": "36.1609320"
+            },
+            "sorgu": "İSKENDERUN TEKNİK ÜNİVERSİTESİ, Hatay, Türkiye"
+          }
+        }
+      ]
+    },
+    "Isparta": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "ISPARTA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "https://isparta.edu.tr/",
+          "adres": "Isparta uygulamalı Bilimler Üniversitesi Rektörlüğü, Bahçelievler Mah., 102. Cad., No:24, 32200, ISPARTA",
+          "koordinat": {
+            "lat": "37.7791374",
+            "lon": "30.5467289",
+            "boundingbox": {
+              "south": "37.7785204",
+              "north": "37.7796632",
+              "west": "30.5460662",
+              "east": "30.5473466"
+            },
+            "sorgu": "ISPARTA UYGULAMALI BİLİMLER ÜNİVERSİTESİ, Isparta, Türkiye"
+          }
+        },
+        {
+          "ad": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.sdu.edu.tr/",
+          "adres": "Süleyman Demirel Üniversitesi Batı Yerleşkesi Rektörlük Binası 32260  Çünür / ISPARTA",
+          "koordinat": {
+            "lat": "37.8379545",
+            "lon": "30.5350457",
+            "boundingbox": {
+              "south": "37.8229662",
+              "north": "37.8530159",
+              "west": "30.5272520",
+              "east": "30.5474259"
+            },
+            "sorgu": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ, Isparta, Türkiye"
+          }
+        }
+      ]
+    },
+    "Iğdır": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "IĞDIR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.igdir.edu.tr",
+          "adres": "Şehit Bülent Yurtseven Kampüsü/ IĞDIR",
+          "koordinat": {
+            "lat": "39.8120396",
+            "lon": "44.0741718",
+            "boundingbox": {
+              "south": "39.8045586",
+              "north": "39.8172083",
+              "west": "44.0715326",
+              "east": "44.0772281"
+            },
+            "sorgu": "IĞDIR ÜNİVERSİTESİ, Iğdır, Türkiye"
+          }
+        }
+      ]
+    },
+    "İstanbul": {
+      "universite_sayisi": 58,
+      "universiteler": [
+        {
+          "ad": "ACIBADEM MEHMET ALİ AYDINLAR ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.acibadem.edu.tr",
+          "adres": "İçerenköy Mah. Kayışdağı Cad. No:32 İçerenköy 34752 Ataşehir İstanbul",
+          "koordinat": null
+        },
+        {
+          "ad": "ALTINBAŞ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.altinbas.edu.tr/tr",
+          "adres": "Mahmutbey, Dİlmenler Cd. No. 26 Bağcılar, İstanbul",
+          "koordinat": {
+            "lat": "41.0573336",
+            "lon": "28.8206482",
+            "boundingbox": {
+              "south": "41.0567600",
+              "north": "41.0579655",
+              "west": "28.8197724",
+              "east": "28.8217582"
+            },
+            "sorgu": "ALTINBAŞ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "ATAŞEHİR ADIGÜZEL MESLEK YÜKSEKOKULU",
+          "tur": "Vakıf",
+          "website": "http://www.adiguzel.edu.tr/",
+          "adres": "Yenişehir Mahallesi Barajyolu Caddesi Çağlayan Sokak No:18 Ataşehir / İstanbul",
+          "koordinat": {
+            "lat": "40.9954490",
+            "lon": "29.1423634",
+            "boundingbox": {
+              "south": "40.9953990",
+              "north": "40.9954990",
+              "west": "29.1423134",
+              "east": "29.1424134"
+            },
+            "sorgu": "ATAŞEHİR ADIGÜZEL MESLEK YÜKSEKOKULU, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "BAHÇEŞEHİR ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.bahcesehir.edu.tr",
+          "adres": "Çırağan Caddesi Osmanpaşa Mektebi Sokak No: 4-6 3453 Beşiktaş, İSTANBUL / TÜRKİYE",
+          "koordinat": {
+            "lat": "41.0421950",
+            "lon": "29.0076830",
+            "boundingbox": {
+              "south": "41.0421450",
+              "north": "41.0422450",
+              "west": "29.0076330",
+              "east": "29.0077330"
+            },
+            "sorgu": "BAHÇEŞEHİR ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "BEYKOZ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.beykoz.edu.tr",
+          "adres": "Kavacık Mahallesi Orhan Veli Kanık Caddesi No:114 Kavacık Beykoz İstanbul",
+          "koordinat": {
+            "lat": "41.0919460",
+            "lon": "29.0942741",
+            "boundingbox": {
+              "south": "41.0917786",
+              "north": "41.0921134",
+              "west": "29.0940756",
+              "east": "29.0944725"
+            },
+            "sorgu": "BEYKOZ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "BEZM-İ ÂLEM VAKIF ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.bezmialem.edu.tr/",
+          "adres": "Adnan Menderes Bulvarı Vatan Cad. 34093 Fatih/İSTANBUL",
+          "koordinat": null
+        },
+        {
+          "ad": "BİRUNİ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.biruni.edu.tr/",
+          "adres": "10. Yıl Caddesi Protokol Yolu No: 45 (Eski Kozlu Mezarlığı altı, Silivrikapı ve Belgratkapı İett durakları arası) 34010 Topkapı İstanbul",
+          "koordinat": {
+            "lat": "41.0045690",
+            "lon": "28.9205970",
+            "boundingbox": {
+              "south": "41.0045190",
+              "north": "41.0046190",
+              "west": "28.9205470",
+              "east": "28.9206470"
+            },
+            "sorgu": "BİRUNİ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "BOĞAZİÇİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.boun.edu.tr",
+          "adres": "Boğaziçi Üniversitesi \n34342 Bebek/Istanbul Türkiye",
+          "koordinat": {
+            "lat": "41.0844751",
+            "lon": "29.0535915",
+            "boundingbox": {
+              "south": "41.0821825",
+              "north": "41.0867426",
+              "west": "29.0496219",
+              "east": "29.0551287"
+            },
+            "sorgu": "BOĞAZİÇİ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "DEMİROĞLU BİLİM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.demiroglu.bilim.edu.tr",
+          "adres": "Büyükdere Cad. No:120 Esentepe-Şişli İSTANBUL",
+          "koordinat": null
+        },
+        {
+          "ad": "DOĞUŞ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.dogus.edu.tr",
+          "adres": "Doğuş Üniversitesi Zeamet sk. 34722 Kadıköy/İstanbul",
+          "koordinat": {
+            "lat": "41.0016410",
+            "lon": "29.1762274",
+            "boundingbox": {
+              "south": "41.0009972",
+              "north": "41.0022850",
+              "west": "29.1750053",
+              "east": "29.1774492"
+            },
+            "sorgu": "DOĞUŞ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.fsm.edu.tr",
+          "adres": "Zeyrek Mah. Büyük karaman Cad. No:53 FATİH/ İSTANBUL",
+          "koordinat": {
+            "lat": "41.0152170",
+            "lon": "29.0709130",
+            "boundingbox": {
+              "south": "41.0151670",
+              "north": "41.0152670",
+              "west": "29.0708630",
+              "east": "29.0709630"
+            },
+            "sorgu": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "FENERBAHÇE ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.fbu.edu.tr",
+          "adres": "Atatürk Mah. Ataşehir Bulvarı Ertuğrul Gazi Sk. Metropol İstanbul E Blok, 34758 Ataşehir-İstanbul",
+          "koordinat": {
+            "lat": "40.9946664",
+            "lon": "29.1205664",
+            "boundingbox": {
+              "south": "40.9946164",
+              "north": "40.9947164",
+              "west": "29.1205164",
+              "east": "29.1206164"
+            },
+            "sorgu": "FENERBAHÇE ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "GALATASARAY ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.gsu.edu.tr",
+          "adres": "Galatasaray Üniversitesi Çırağan Cad. No:36 34349 Ortaköy/İstanbul",
+          "koordinat": {
+            "lat": "41.0459923",
+            "lon": "29.0204640",
+            "boundingbox": {
+              "south": "41.0450121",
+              "north": "41.0469779",
+              "west": "29.0185242",
+              "east": "29.0211663"
+            },
+            "sorgu": "GALATASARAY ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "HALİÇ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.halic.edu.tr",
+          "adres": "Sütlüce Mahallesi, İmrahor Caddesi, No:11, Beyoğlu, istanbul",
+          "koordinat": {
+            "lat": "41.0885421",
+            "lon": "28.9523297",
+            "boundingbox": {
+              "south": "41.0858175",
+              "north": "41.0910359",
+              "west": "28.9501180",
+              "east": "28.9534016"
+            },
+            "sorgu": "HALİÇ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "IŞIK ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.isikun.edu.tr/",
+          "adres": "Işık Üniversitesi, Meşrutiyet Köyü, Üniversitesi Sok. No:2 ŞİLE/İSTANBUL",
+          "koordinat": {
+            "lat": "41.1696833",
+            "lon": "29.5638991",
+            "boundingbox": {
+              "south": "41.1696333",
+              "north": "41.1697333",
+              "west": "29.5638491",
+              "east": "29.5639491"
+            },
+            "sorgu": "IŞIK ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İBN HALDUN ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.ihu.edu.tr",
+          "adres": "Başak Mah. Ordu Cad. F-05 Blok No:3 P.K. 34480 Başakşehir/İST.",
+          "koordinat": {
+            "lat": "41.1376779",
+            "lon": "28.7991369",
+            "boundingbox": {
+              "south": "41.1318639",
+              "north": "41.1433810",
+              "west": "28.7953060",
+              "east": "28.8037396"
+            },
+            "sorgu": "İBN HALDUN ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL 29 MAYIS ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.29mayis.edu.tr",
+          "adres": "Elmalıkent Mah. Elmalıkent Cad. No:4\nÜmraniye / İSTANBUL",
+          "koordinat": {
+            "lat": "41.0325606",
+            "lon": "29.0986924",
+            "boundingbox": {
+              "south": "41.0307947",
+              "north": "41.0342551",
+              "west": "29.0973553",
+              "east": "29.1001173"
+            },
+            "sorgu": "İSTANBUL 29 MAYIS ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "İSTANBUL AREL ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.arel.edu.tr",
+          "adres": "İstanbul Arel Üniversitesi -Türkoba Mah. Erguvan Sokak No: 26/K Tepekent-B.Çekmece/İSTANBUL",
+          "koordinat": {
+            "lat": "41.0551435",
+            "lon": "28.5004754",
+            "boundingbox": {
+              "south": "41.0539249",
+              "north": "41.0557995",
+              "west": "28.4996076",
+              "east": "28.5014007"
+            },
+            "sorgu": "İSTANBUL AREL ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL ATLAS ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.atlas.edu.tr",
+          "adres": "Hamidiye Mahallesi Anadolu Caddesi No:40/2 Kağıthane/İSTANBUL",
+          "koordinat": {
+            "lat": "41.0978356",
+            "lon": "28.9790778",
+            "boundingbox": {
+              "south": "41.0967079",
+              "north": "41.0991051",
+              "west": "28.9782134",
+              "east": "28.9798481"
+            },
+            "sorgu": "İSTANBUL ATLAS ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL AYDIN ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.aydin.edu.tr",
+          "adres": "Florya Halit Aydın Kampüsü Beşyol Mah. İnönü Cad. No: 38 Sefaköy-Küçükçekmece/İSTANBUL",
+          "koordinat": {
+            "lat": "40.9916257",
+            "lon": "28.7967971",
+            "boundingbox": {
+              "south": "40.9910621",
+              "north": "40.9924741",
+              "west": "28.7952645",
+              "east": "28.7980844"
+            },
+            "sorgu": "İSTANBUL AYDIN ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL BEYKENT ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.beykent.edu.tr",
+          "adres": "Ayazağa Mahallesi, Hadım Koru Yolu Caddesi, No:19 Sarıyer/İSTANBUL",
+          "koordinat": {
+            "lat": "41.0198945",
+            "lon": "28.6243866",
+            "boundingbox": {
+              "south": "41.0194280",
+              "north": "41.0203165",
+              "west": "28.6239824",
+              "east": "28.6248229"
+            },
+            "sorgu": "İSTANBUL BEYKENT ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL BİLGİ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.bilgi.edu.tr",
+          "adres": "Eski Silahtarağa Elektrik Santralı Kazım Karabekir Cad. No: 2/13 34060 Eyüpsultan İstanbul",
+          "koordinat": {
+            "lat": "41.0683024",
+            "lon": "28.9461650",
+            "boundingbox": {
+              "south": "41.0682281",
+              "north": "41.0684404",
+              "west": "28.9460486",
+              "east": "28.9462816"
+            },
+            "sorgu": "İSTANBUL BİLGİ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL ESENYURT ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.esenyurt.edu.tr",
+          "adres": "Zafer Mah. Adile Naşit Bulvarı No:1 Esenyurt-İSTANBUL",
+          "koordinat": {
+            "lat": "41.0203836",
+            "lon": "28.6873361",
+            "boundingbox": {
+              "south": "41.0203336",
+              "north": "41.0204336",
+              "west": "28.6872861",
+              "east": "28.6873861"
+            },
+            "sorgu": "İSTANBUL ESENYURT ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL GALATA ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.galata.edu.tr",
+          "adres": "Evliya Çelebi Mahallesi Meşrutiyet Caddesi No: 62 Tepebaşı/Beyoğlu/İstanbul",
+          "koordinat": {
+            "lat": "41.0273560",
+            "lon": "28.9718080",
+            "boundingbox": {
+              "south": "41.0273045",
+              "north": "41.0275030",
+              "west": "28.9717252",
+              "east": "28.9720516"
+            },
+            "sorgu": "İSTANBUL GALATA ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL GEDİK ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.gedik.edu.tr",
+          "adres": "Cumhuriyet Mahallesi İlkbahar Sokak No: 1 Yakacık 34876 Kartal İstanbul",
+          "koordinat": {
+            "lat": "40.9019041",
+            "lon": "29.2194487",
+            "boundingbox": {
+              "south": "40.9010593",
+              "north": "40.9026835",
+              "west": "29.2190570",
+              "east": "29.2202461"
+            },
+            "sorgu": "İSTANBUL GEDİK ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL GELİŞİM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.gelisim.edu.tr",
+          "adres": "Cihangir Mahallesi Şehit Jandarma Komando Er Hakan Öner Sk. No:1 Avcılar / İSTANBUL",
+          "koordinat": {
+            "lat": "40.9938018",
+            "lon": "28.7000342",
+            "boundingbox": {
+              "south": "40.9929218",
+              "north": "40.9948998",
+              "west": "28.6992351",
+              "east": "28.7011222"
+            },
+            "sorgu": "İSTANBUL GELİŞİM ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL KENT ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.kent.edu.tr",
+          "adres": "Cihangir Mahallesi Sıraselviler Caddesi No:71 34433 Beyoğlu İSTANBUL",
+          "koordinat": {
+            "lat": "41.0332393",
+            "lon": "28.9844947",
+            "boundingbox": {
+              "south": "41.0325563",
+              "north": "41.0335925",
+              "west": "28.9838249",
+              "east": "28.9849668"
+            },
+            "sorgu": "İSTANBUL KENT ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.iku.edu.tr",
+          "adres": "Ataköy Yerleşkesi, 34156 Bakırköy / İSTANBUL",
+          "koordinat": {
+            "lat": "40.9912277",
+            "lon": "28.8320899",
+            "boundingbox": {
+              "south": "40.9902454",
+              "north": "40.9922035",
+              "west": "28.8314363",
+              "east": "28.8326594"
+            },
+            "sorgu": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL MEDENİYET ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.medeniyet.edu.tr",
+          "adres": "Dumlupınar mahallesi, D-100 Karayolu No:98  Kadıköy / İstanbul",
+          "koordinat": {
+            "lat": "40.9950904",
+            "lon": "29.0655446",
+            "boundingbox": {
+              "south": "40.9950404",
+              "north": "40.9951404",
+              "west": "29.0654946",
+              "east": "29.0655946"
+            },
+            "sorgu": "İSTANBUL MEDENİYET ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL MEDİPOL ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.medipol.edu.tr",
+          "adres": "Kavacık Mah.Ekinciler Cad.No:19, 34840 Beykoz-İstanbul",
+          "koordinat": {
+            "lat": "41.0911385",
+            "lon": "29.0916743",
+            "boundingbox": {
+              "south": "41.0910885",
+              "north": "41.0911885",
+              "west": "29.0916243",
+              "east": "29.0917243"
+            },
+            "sorgu": "İSTANBUL MEDİPOL ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.nisantasi.edu.tr",
+          "adres": "Maslak Mahallesi, Taşyoncası Sokak,\nNo: 1V ve No:1Y Bina Kodu: 34481742\nSarıyer/İstanbul",
+          "koordinat": {
+            "lat": "41.1172240",
+            "lon": "29.0093130",
+            "boundingbox": {
+              "south": "41.1171740",
+              "north": "41.1172740",
+              "west": "29.0092630",
+              "east": "29.0093630"
+            },
+            "sorgu": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "İSTANBUL OKAN ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.okan.edu.tr",
+          "adres": "Okan Üniversitesi Tuzla Kampüsü, 34959 Akfırat - Tuzla / İSTANBUL",
+          "koordinat": {
+            "lat": "40.9518575",
+            "lon": "29.3904140",
+            "boundingbox": {
+              "south": "40.9500169",
+              "north": "40.9536762",
+              "west": "29.3864611",
+              "east": "29.3943890"
+            },
+            "sorgu": "İSTANBUL OKAN ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "İSTANBUL RUMELİ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.rumeli.edu.tr",
+          "adres": "Yeni Mahalle Mah. Mehmet Silivrili Cad. No: 38/8 Posta Kodu 34570\nSİLİVRİ-İSTANBUL",
+          "koordinat": {
+            "lat": "41.0786557",
+            "lon": "28.2698742",
+            "boundingbox": {
+              "south": "41.0779338",
+              "north": "41.0793835",
+              "west": "28.2689434",
+              "east": "28.2708102"
+            },
+            "sorgu": "İSTANBUL RUMELİ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL SABAHATTİN ZAİM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.izu.edu.tr/",
+          "adres": "Halkalı Cad. No: 281 Halkalı - Küçükçekmece / İSTANBUL Posta Kodu: 34303",
+          "koordinat": {
+            "lat": "41.0309731",
+            "lon": "28.7843656",
+            "boundingbox": {
+              "south": "41.0265647",
+              "north": "41.0351580",
+              "west": "28.7781463",
+              "east": "28.7898457"
+            },
+            "sorgu": "İSTANBUL SABAHATTİN ZAİM ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "İSTANBUL SAĞLIK VE SOSYAL BİLİMLER MESLEK YÜKSEKOKULU",
+          "tur": "Vakıf",
+          "website": "www.issb.edu.tr",
+          "adres": "Cankurtaran Mahallesi Kennedy Caddesi No:2 Ahırkapı Feneri Yanı Fatih İSTANBUL",
+          "koordinat": null
+        },
+        {
+          "ad": "İSTANBUL SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.istun.edu.tr",
+          "adres": "Sütlüce Kampüsü\nSütlüce Mah. İmrahor Cad. No: 82\nBeyoğlu – İstanbul",
+          "koordinat": {
+            "lat": "41.0561912",
+            "lon": "28.9509751",
+            "boundingbox": {
+              "south": "41.0561412",
+              "north": "41.0562412",
+              "west": "28.9509251",
+              "east": "28.9510251"
+            },
+            "sorgu": "İSTANBUL SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL ŞİŞLİ MESLEK YÜKSEKOKULU",
+          "tur": "Vakıf",
+          "website": "www.sisli.edu.tr",
+          "adres": "Maslak Mah. Atatürk Oto Sanayi Sitesi 55. Sok. No:2 Sarıyer/ İSTANBUL",
+          "koordinat": {
+            "lat": "41.0679274",
+            "lon": "29.0089856",
+            "boundingbox": {
+              "south": "41.0677607",
+              "north": "41.0680973",
+              "west": "29.0087831",
+              "east": "29.0091897"
+            },
+            "sorgu": "İSTANBUL ŞİŞLİ MESLEK YÜKSEKOKULU, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.itu.edu.tr",
+          "adres": "İTÜ Ayazağa Yerleşkesi yeni Rektörlük Binası Kat:2 MASLAK-SARIYER-İSTANBUL",
+          "koordinat": {
+            "lat": "41.1045571",
+            "lon": "29.0263441",
+            "boundingbox": {
+              "south": "41.0987891",
+              "north": "41.1109620",
+              "west": "29.0143934",
+              "east": "29.0378832"
+            },
+            "sorgu": "İSTANBUL TEKNİK ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL TİCARET ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.ticaret.edu.tr",
+          "adres": "Örnektepe Mahallesi, İmrahor Caddesi No: 88/2 34445 Beyoğlu / İSTANBUL",
+          "koordinat": {
+            "lat": "40.9525743",
+            "lon": "29.1196499",
+            "boundingbox": {
+              "south": "40.9521745",
+              "north": "40.9533389",
+              "west": "29.1188028",
+              "east": "29.1204804"
+            },
+            "sorgu": "İSTANBUL TİCARET ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL TOPKAPI ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.topkapi.edu.tr",
+          "adres": "Prof.Muammer Aksoy Cd. No: 10 Kazlıçeşme / İSTANBUL",
+          "koordinat": {
+            "lat": "41.0159187",
+            "lon": "28.9066445",
+            "boundingbox": {
+              "south": "41.0152357",
+              "north": "41.0166497",
+              "west": "28.9055099",
+              "east": "28.9076963"
+            },
+            "sorgu": "İSTANBUL TOPKAPI ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "İSTANBUL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.istanbul.edu.tr",
+          "adres": "İSTANBUL ÜNİVERSİTESİ REKTÖRLÜK\nİSTANBUL UNIVERSITY RECTORATE\nİstanbul Üniversitesi, Beyazıt Yerleşkesi\n34452 Beyazıt, İstanbul – Türkiye",
+          "koordinat": {
+            "lat": "41.0132424",
+            "lon": "28.9637609",
+            "boundingbox": {
+              "south": "41.0131924",
+              "north": "41.0132924",
+              "west": "28.9637109",
+              "east": "28.9638109"
+            },
+            "sorgu": "İSTANBUL ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
+          "tur": "Devlet",
+          "website": "https://iuc.edu.tr",
+          "adres": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğü 34320 Avcılar/İstanbul",
+          "koordinat": {
+            "lat": "41.0048931",
+            "lon": "28.9397620",
+            "boundingbox": {
+              "south": "41.0028419",
+              "north": "41.0068010",
+              "west": "28.9362077",
+              "east": "28.9441488"
+            },
+            "sorgu": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTANBUL YENİ YÜZYIL ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.yeniyuzyil.edu.tr",
+          "adres": "T.C. İstanbul Yeni Yüzyıl Üniversitesi\nTopkapı Dr. Azmi  Ofluoğlu Yerleşkesi\nMaltepe Mahallesi, Yılanlı Ayazma Caddesi No:26, 34010 Cevizlibağ- Zeytinburnu / İSTANBUL",
+          "koordinat": {
+            "lat": "41.0159187",
+            "lon": "28.9066445",
+            "boundingbox": {
+              "south": "41.0152357",
+              "north": "41.0166497",
+              "west": "28.9055099",
+              "east": "28.9076963"
+            },
+            "sorgu": "İSTANBUL YENİ YÜZYIL ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "İSTİNYE ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.istinye.edu.tr",
+          "adres": "İstinye Üniversitesi Topkapı Kampüsü, Maltepe Mah., Teyyareci Sami Sokak, No.3 Zeytinburnu, İstanbul, 34010",
+          "koordinat": {
+            "lat": "41.0149199",
+            "lon": "28.9050122",
+            "boundingbox": {
+              "south": "41.0144240",
+              "north": "41.0153862",
+              "west": "28.9043028",
+              "east": "28.9058941"
+            },
+            "sorgu": "İSTİNYE ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "KADİR HAS ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.khas.edu.tr",
+          "adres": "Kadir Has Üniversitesi, Kadir Has Caddesi,\nCibali / İSTANBUL 34083",
+          "koordinat": {
+            "lat": "41.0519290",
+            "lon": "28.3805077",
+            "boundingbox": {
+              "south": "41.0515919",
+              "north": "41.0523582",
+              "west": "28.3802815",
+              "east": "28.3810739"
+            },
+            "sorgu": "KADİR HAS ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "KOÇ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.ku.edu.tr",
+          "adres": "Koç Üniversitesi, Rumelifeneri Yolu, 34450, SARIYER, ISTANBUL",
+          "koordinat": {
+            "lat": "41.2031590",
+            "lon": "29.0728654",
+            "boundingbox": {
+              "south": "41.1942303",
+              "north": "41.2123534",
+              "west": "29.0646658",
+              "east": "29.0851110"
+            },
+            "sorgu": "KOÇ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "MALTEPE ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.maltepe.edu.tr/",
+          "adres": "Maltepe Üniversitesi Marmara Eğitim Köyü PK:34857 MALTEPE İSTANBUL",
+          "koordinat": {
+            "lat": "40.9601471",
+            "lon": "29.1947971",
+            "boundingbox": {
+              "south": "40.9600971",
+              "north": "40.9601971",
+              "west": "29.1947471",
+              "east": "29.1948471"
+            },
+            "sorgu": "MALTEPE ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "MARMARA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.marmara.edu.tr",
+          "adres": "M.Ü.Göztepe Kampüsü Rektörlük Binası 34722 Kadıköy / İSTANBUL",
+          "koordinat": {
+            "lat": "41.1422370",
+            "lon": "29.0561820",
+            "boundingbox": {
+              "south": "41.1421870",
+              "north": "41.1422870",
+              "west": "29.0561320",
+              "east": "29.0562320"
+            },
+            "sorgu": "MARMARA ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "MEF ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.mef.edu.tr",
+          "adres": "Ayazağa Cad. No.4 34396\nMaslak - Sarıyer - İstanbul",
+          "koordinat": {
+            "lat": "41.1080918",
+            "lon": "29.0086661",
+            "boundingbox": {
+              "south": "41.1071532",
+              "north": "41.1090297",
+              "west": "29.0083538",
+              "east": "29.0090392"
+            },
+            "sorgu": "MEF ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "MİMAR SİNAN GÜZEL SANATLAR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "https://www.msgsu.edu.tr",
+          "adres": "Meclis-i Mebusan Caddesi No: 24\nFındıklı 34427 İstanbul",
+          "koordinat": {
+            "lat": "41.0300797",
+            "lon": "28.9891205",
+            "boundingbox": {
+              "south": "41.0289867",
+              "north": "41.0310872",
+              "west": "28.9879466",
+              "east": "28.9901780"
+            },
+            "sorgu": "MİMAR SİNAN GÜZEL SANATLAR ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "ÖZYEĞİN ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.ozyegin.edu.tr",
+          "adres": "Nişantepe Mah. Orman Sok. No:34-36 Çekmeköy-İstanbul",
+          "koordinat": {
+            "lat": "41.0320475",
+            "lon": "29.2597880",
+            "boundingbox": {
+              "south": "41.0280814",
+              "north": "41.0360683",
+              "west": "29.2557681",
+              "east": "29.2626378"
+            },
+            "sorgu": "ÖZYEĞİN ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "PİRİ REİS ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.pirireis.edu.tr",
+          "adres": "Postane Mahallesi, Eflatun Sk. No:8, 34940 Tuzla/İSTANBUL",
+          "koordinat": {
+            "lat": "40.8163860",
+            "lon": "29.2901960",
+            "boundingbox": {
+              "south": "40.8163360",
+              "north": "40.8164360",
+              "west": "29.2901460",
+              "east": "29.2902460"
+            },
+            "sorgu": "PİRİ REİS ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "SABANCI ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.sabanciuniv.edu",
+          "adres": "Sabancı Üniversite Orta Mah. Üniversite Caddesi No:27 34956 Orhanlı Tuzla İstanbu",
+          "koordinat": {
+            "lat": "40.8927159",
+            "lon": "29.3786332",
+            "boundingbox": {
+              "south": "40.8877545",
+              "north": "40.8981998",
+              "west": "29.3711311",
+              "east": "29.3867399"
+            },
+            "sorgu": "SABANCI ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.sbu.edu.tr",
+          "adres": "Mekteb-i Tıbbiye-i Şahane (Haydarpaşa) Külliyesi, Selimiye Mah. Tıbbiye Cad. No:38 34668 ÜSKÜDAR/İSTANBUL",
+          "koordinat": {
+            "lat": "41.0039615",
+            "lon": "29.0197387",
+            "boundingbox": {
+              "south": "41.0027305",
+              "north": "41.0055963",
+              "west": "29.0173069",
+              "east": "29.0219830"
+            },
+            "sorgu": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "TÜRK-ALMAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.tau.edu.tr/",
+          "adres": "Şahinkaya Cad. No: 86 Beykoz/İSTANBUL",
+          "koordinat": {
+            "lat": "41.1438420",
+            "lon": "29.1008949",
+            "boundingbox": {
+              "south": "41.1393469",
+              "north": "41.1481770",
+              "west": "29.0990314",
+              "east": "29.1039886"
+            },
+            "sorgu": "TÜRK-ALMAN ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "ÜSKÜDAR ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.uskudar.edu.tr",
+          "adres": "Altunizade Mah.Haluk Türksoy Sok. No:14 Üsküdar/İstanbul",
+          "koordinat": {
+            "lat": "41.0246233",
+            "lon": "29.0190178",
+            "boundingbox": {
+              "south": "41.0243628",
+              "north": "41.0247824",
+              "west": "29.0188284",
+              "east": "29.0201240"
+            },
+            "sorgu": "ÜSKÜDAR ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "YEDİTEPE ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.yeditepe.edu.tr/",
+          "adres": "26 Ağustos Yerleşimi.Kayışdağı Cad.34755 Ataşehir/İstanbul",
+          "koordinat": {
+            "lat": "40.9713320",
+            "lon": "29.1505921",
+            "boundingbox": {
+              "south": "40.9673710",
+              "north": "40.9753768",
+              "west": "29.1449538",
+              "east": "29.1559408"
+            },
+            "sorgu": "YEDİTEPE ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        },
+        {
+          "ad": "YILDIZ TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.yildiz.edu.tr",
+          "adres": "Davutpaşa Mah. Davutpaşa Cad. 34220 Esenler - İstanbul",
+          "koordinat": {
+            "lat": "41.0522441",
+            "lon": "29.0105277",
+            "boundingbox": {
+              "south": "41.0500232",
+              "north": "41.0545951",
+              "west": "29.0087432",
+              "east": "29.0123463"
+            },
+            "sorgu": "YILDIZ TEKNİK ÜNİVERSİTESİ, İstanbul, Türkiye"
+          }
+        }
+      ]
+    },
+    "İzmir": {
+      "universite_sayisi": 10,
+      "universiteler": [
+        {
+          "ad": "DOKUZ EYLÜL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.deu.edu.tr",
+          "adres": "Cumhuriyet Bulvarı No:144 Alsancak 35210 Konak/İZMİR",
+          "koordinat": {
+            "lat": "38.4305296",
+            "lon": "27.1369650",
+            "boundingbox": {
+              "south": "38.4298747",
+              "north": "38.4311436",
+              "west": "27.1358927",
+              "east": "27.1379014"
+            },
+            "sorgu": "DOKUZ EYLÜL ÜNİVERSİTESİ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "EGE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ege.edu.tr",
+          "adres": "Ege Üniversitesi Rektörlüğü Gençlik Caddesi No:12 PK.35040 Bornova / İzmir",
+          "koordinat": {
+            "lat": "38.4596868",
+            "lon": "27.2288358",
+            "boundingbox": {
+              "south": "38.4593073",
+              "north": "38.4600569",
+              "west": "27.2280386",
+              "east": "27.2295368"
+            },
+            "sorgu": "EGE ÜNİVERSİTESİ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "İZMİR BAKIRÇAY ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "bakircay.edu.tr",
+          "adres": "Seyrek Kampüsü/ Gazi Mustafa Kemal Mah.Kaynaklar Cad./ Seyrek/Menemen/İZMİR",
+          "koordinat": {
+            "lat": "38.5811253",
+            "lon": "26.9634248",
+            "boundingbox": {
+              "south": "38.5793046",
+              "north": "38.5825982",
+              "west": "26.9607925",
+              "east": "26.9655069"
+            },
+            "sorgu": "İZMİR BAKIRÇAY ÜNİVERSİTESİ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.idu.edu.tr",
+          "adres": "Üçkuyular Mahallesi, Gürsel Aksel Bulvarı, No:14 35140 Karabağlar/İZMİR",
+          "koordinat": {
+            "lat": "38.3934871",
+            "lon": "27.0736037",
+            "boundingbox": {
+              "south": "38.3932183",
+              "north": "38.3937628",
+              "west": "27.0734299",
+              "east": "27.0742232"
+            },
+            "sorgu": "İZMİR DEMOKRASİ ÜNİVERSİTESİ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "İZMİR EKONOMİ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.ieu.edu.tr",
+          "adres": "SAKARYA CAD. NO:156 BALÇOVA/İZMİR",
+          "koordinat": {
+            "lat": "38.3884614",
+            "lon": "27.0445978",
+            "boundingbox": {
+              "south": "38.3876707",
+              "north": "38.3896513",
+              "west": "27.0433384",
+              "east": "27.0457994"
+            },
+            "sorgu": "İZMİR EKONOMİ ÜNİVERSİTESİ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "İZMİR KATİP ÇELEBİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ikc.edu.tr/",
+          "adres": "İzmir Kâtip Çelebi Üniversitesi Çiğli Ana Yerleşkesi\r\n35620 İZMİR",
+          "koordinat": {
+            "lat": "38.5123509",
+            "lon": "27.0313048",
+            "boundingbox": {
+              "south": "38.5076979",
+              "north": "38.5240060",
+              "west": "27.0280034",
+              "east": "27.0362251"
+            },
+            "sorgu": "İZMİR KATİP ÇELEBİ ÜNİVERSİTESİ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "İZMİR KAVRAM MESLEK YÜKSEKOKULU",
+          "tur": "Vakıf",
+          "website": "www.kavram.edu.tr",
+          "adres": "Oğuzlar Mah. 1251/2 Sok. No:8 Konak/İzmir",
+          "koordinat": {
+            "lat": "38.4232272",
+            "lon": "27.1514536",
+            "boundingbox": {
+              "south": "38.4221371",
+              "north": "38.4242983",
+              "west": "27.1494940",
+              "east": "27.1519285"
+            },
+            "sorgu": "İZMİR KAVRAM MESLEK YÜKSEKOKULU, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "İZMİR TINAZTEPE ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.tinaztepe.edu.tr",
+          "adres": "Aydoğdu Mahallesi, 1267/1 Sk., No.4 35400 Buca/İzmir",
+          "koordinat": {
+            "lat": "38.4637740",
+            "lon": "27.1944378",
+            "boundingbox": {
+              "south": "38.4636206",
+              "north": "38.4639273",
+              "west": "27.1939558",
+              "east": "27.1949199"
+            },
+            "sorgu": "İZMİR TINAZTEPE ÜNİVERSİTESİ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
+          "tur": "Devlet",
+          "website": "http://www.iyte.edu.tr/",
+          "adres": "İzmir Yüksek Teknoloji Enstitüsü Gülbahçe Kampüsü Urla/İZMİR",
+          "koordinat": {
+            "lat": "38.3226588",
+            "lon": "26.6377295",
+            "boundingbox": {
+              "south": "38.3119470",
+              "north": "38.3334613",
+              "west": "26.6275588",
+              "east": "26.6464403"
+            },
+            "sorgu": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ, İzmir, Türkiye"
+          }
+        },
+        {
+          "ad": "YAŞAR ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.yasar.edu.tr",
+          "adres": "Üniversite Cad., No.:35-37, Ağaçlı Yol, Bornova-İZMİR",
+          "koordinat": {
+            "lat": "38.4544343",
+            "lon": "27.2024535",
+            "boundingbox": {
+              "south": "38.4534144",
+              "north": "38.4554639",
+              "west": "27.2014094",
+              "east": "27.2036998"
+            },
+            "sorgu": "YAŞAR ÜNİVERSİTESİ, Turkey"
+          }
+        }
+      ]
+    },
+    "Kahramanmaraş": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.istiklal.edu.tr",
+          "adres": "Kahramanmaraş İstiklal Üniversitesi Rektörlüğü, Menderes Mah. Cumhuriyet Bulvarı 46036 Sokak No:7 46060 Dulkadiroğlu/Kahramanmaraş",
+          "koordinat": {
+            "lat": "37.5951264",
+            "lon": "36.8488149",
+            "boundingbox": {
+              "south": "37.5946738",
+              "north": "37.5953560",
+              "west": "36.8486002",
+              "east": "36.8494337"
+            },
+            "sorgu": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.ksu.edu.tr",
+          "adres": "Kahramanmaraş Sütçü İmam Üniversitesi Rektörlüğü,  Avşar Mah. Batı Çevreyolu Blv.  No: 251/A 46040 - Onikişubat/Kahramanmaraş",
+          "koordinat": {
+            "lat": "37.5885518",
+            "lon": "36.8189117",
+            "boundingbox": {
+              "south": "37.5817666",
+              "north": "37.5952897",
+              "west": "36.8042903",
+              "east": "36.8415858"
+            },
+            "sorgu": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ, Kahramanmaraş, Türkiye"
+          }
+        }
+      ]
+    },
+    "Karabük": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KARABÜK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.karabuk.edu.tr/",
+          "adres": "Karabük Üniversitesi Demir Çelik Kampüsü Balıklar Kaya Mevkii",
+          "koordinat": {
+            "lat": "41.2072548",
+            "lon": "32.6583796",
+            "boundingbox": {
+              "south": "41.1978930",
+              "north": "41.2169163",
+              "west": "32.6505815",
+              "east": "32.6622652"
+            },
+            "sorgu": "KARABÜK ÜNİVERSİTESİ, Karabük, Türkiye"
+          }
+        }
+      ]
+    },
+    "Karaman": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.kmu.edu.tr",
+          "adres": "Karamanoğlu Mehmetbey Üniversitesi, Yunus Emre Yerleşkesi, 70100 KARAMAN / TÜRKİYE",
+          "koordinat": {
+            "lat": "37.1725771",
+            "lon": "33.2584112",
+            "boundingbox": {
+              "south": "37.1645146",
+              "north": "37.1807948",
+              "west": "33.2454009",
+              "east": "33.2652884"
+            },
+            "sorgu": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ, Karaman, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kars": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KAFKAS ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.kafkas.edu.tr",
+          "adres": "Kafkas Üniversitesi Şehitler Mh. Turan Çelik Cd. Kombina Yolu Üzeri Merkez/KARS",
+          "koordinat": {
+            "lat": "40.5809467",
+            "lon": "43.0565672",
+            "boundingbox": {
+              "south": "40.5667096",
+              "north": "40.5954071",
+              "west": "43.0375822",
+              "east": "43.0849123"
+            },
+            "sorgu": "KAFKAS ÜNİVERSİTESİ, Kars, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kastamonu": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KASTAMONU ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.kastamonu.edu.tr/index.php/tr/",
+          "adres": "Kastamonu Üniversitesi Rektörlüğü Kuzeykent Kampüsü Merkez/KASTAMONU",
+          "koordinat": {
+            "lat": "41.4333836",
+            "lon": "33.7650975",
+            "boundingbox": {
+              "south": "41.4223880",
+              "north": "41.4442678",
+              "west": "33.7588366",
+              "east": "33.7731597"
+            },
+            "sorgu": "KASTAMONU ÜNİVERSİTESİ, Kastamonu, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kayseri": {
+      "universite_sayisi": 4,
+      "universiteler": [
+        {
+          "ad": "ABDULLAH GÜL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.agu.edu.tr",
+          "adres": "Barbaros Mahallesi Sümer Kampüsü Kocasinan-KAYSERİ",
+          "koordinat": {
+            "lat": "38.6817463",
+            "lon": "35.6117907",
+            "boundingbox": {
+              "south": "38.6709510",
+              "north": "38.6924813",
+              "west": "35.5958744",
+              "east": "35.6217869"
+            },
+            "sorgu": "ABDULLAH GÜL ÜNİVERSİTESİ, Kayseri, Türkiye"
+          }
+        },
+        {
+          "ad": "ERCİYES ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.erciyes.edu.tr",
+          "adres": "Talas Yolu Melikgazi 38039 KAYSERİ",
+          "koordinat": {
+            "lat": "38.7073914",
+            "lon": "35.5337566",
+            "boundingbox": {
+              "south": "38.6964277",
+              "north": "38.7191787",
+              "west": "35.5153176",
+              "east": "35.5517001"
+            },
+            "sorgu": "ERCİYES ÜNİVERSİTESİ, Kayseri, Türkiye"
+          }
+        },
+        {
+          "ad": "KAYSERİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.kayseri.edu.tr",
+          "adres": "Mevlana Mah. 15 Temmuz Yerleşkesi Kümeevler Talas/KAYSERİ",
+          "koordinat": {
+            "lat": "38.7132000",
+            "lon": "35.5531974",
+            "boundingbox": {
+              "south": "38.7113238",
+              "north": "38.7148592",
+              "west": "35.5504156",
+              "east": "35.5554075"
+            },
+            "sorgu": "KAYSERİ ÜNİVERSİTESİ, Kayseri, Türkiye"
+          }
+        },
+        {
+          "ad": "NUH NACİ YAZGAN ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.nny.edu.tr",
+          "adres": "Erkilet Dere Mah. Kuzey Çevreyolu Nuh Naci Yazgan Üniversitesi Kocasinan/Kayseri",
+          "koordinat": {
+            "lat": "38.7857030",
+            "lon": "35.4078919",
+            "boundingbox": {
+              "south": "38.7825436",
+              "north": "38.7888074",
+              "west": "35.4035114",
+              "east": "35.4131231"
+            },
+            "sorgu": "NUH NACİ YAZGAN ÜNİVERSİTESİ, Kayseri, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kilis": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KİLİS 7 ARALIK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.kilis.edu.tr",
+          "adres": "Mehmet Sanlı Mah. Doğan Güreş Paşa Bulvarı No.134 Merlez/KİLİS",
+          "koordinat": {
+            "lat": "36.7317427",
+            "lon": "37.1027777",
+            "boundingbox": {
+              "south": "36.7283151",
+              "north": "36.7349514",
+              "west": "37.0982910",
+              "east": "37.1052649"
+            },
+            "sorgu": "KİLİS 7 ARALIK ÜNİVERSİTESİ"
+          }
+        }
+      ]
+    },
+    "Kocaeli": {
+      "universite_sayisi": 3,
+      "universiteler": [
+        {
+          "ad": "GEBZE TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.gtu.edu.tr",
+          "adres": "Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet Mah. 2254 Sok. No:2 Gebze/KOCAELİ",
+          "koordinat": {
+            "lat": "40.8114612",
+            "lon": "29.3602715",
+            "boundingbox": {
+              "south": "40.8027653",
+              "north": "40.8201280",
+              "west": "29.3465459",
+              "east": "29.3660008"
+            },
+            "sorgu": "GEBZE TEKNİK ÜNİVERSİTESİ, Kocaeli, Türkiye"
+          }
+        },
+        {
+          "ad": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.kocaelisaglik.edu.tr",
+          "adres": "Yeniköy Merkez Mh. Ilıca Cd. No:29 Başiskele/KOCAELİ",
+          "koordinat": {
+            "lat": "40.6996081",
+            "lon": "29.8838746",
+            "boundingbox": {
+              "south": "40.6980936",
+              "north": "40.7005953",
+              "west": "29.8830806",
+              "east": "29.8848788"
+            },
+            "sorgu": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ, Kocaeli, Türkiye"
+          }
+        },
+        {
+          "ad": "KOCAELİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.kocaeli.edu.tr/",
+          "adres": "Umuttepe Merkez Yerleşkesi 41380 İzmit/KOCAELİ",
+          "koordinat": {
+            "lat": "40.8187372",
+            "lon": "29.9229080",
+            "boundingbox": {
+              "south": "40.8115219",
+              "north": "40.8260926",
+              "west": "29.9104831",
+              "east": "29.9306896"
+            },
+            "sorgu": "KOCAELİ ÜNİVERSİTESİ, Kocaeli, Türkiye"
+          }
+        }
+      ]
+    },
+    "Konya": {
+      "universite_sayisi": 5,
+      "universiteler": [
+        {
+          "ad": "KONYA GIDA VE TARIM ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.gidatarim.edu.tr/",
+          "adres": "Melikşah Mah. Beyşehir Cad. No:9 42080 Meram / KONYA",
+          "koordinat": {
+            "lat": "37.8746284",
+            "lon": "32.4739562",
+            "boundingbox": {
+              "south": "37.8723109",
+              "north": "37.8766902",
+              "west": "32.4715711",
+              "east": "32.4770297"
+            },
+            "sorgu": "KONYA GIDA VE TARIM ÜNİVERSİTESİ, Konya, Türkiye"
+          }
+        },
+        {
+          "ad": "KONYA TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ktun.edu.tr/",
+          "adres": "Akademi Mah. Yeni İstanbul Cad. No:235/1 Selçuklu/KONYA",
+          "koordinat": {
+            "lat": "38.0063993",
+            "lon": "32.5152564",
+            "boundingbox": {
+              "south": "38.0051136",
+              "north": "38.0077464",
+              "west": "32.5131211",
+              "east": "32.5187813"
+            },
+            "sorgu": "KONYA TEKNİK ÜNİVERSİTESİ, Konya, Türkiye"
+          }
+        },
+        {
+          "ad": "KTO KARATAY ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.karatay.edu.tr",
+          "adres": "KTO Karatay Üniversitesi Rektörlüğü Akabe Mah. Alaaddin Kap Cad. No: 130 Karatay/KONYA",
+          "koordinat": {
+            "lat": "37.8648232",
+            "lon": "32.5369246",
+            "boundingbox": {
+              "south": "37.8610959",
+              "north": "37.8668174",
+              "west": "32.5359590",
+              "east": "32.5377506"
+            },
+            "sorgu": "KTO KARATAY ÜNİVERSİTESİ, Konya, Türkiye"
+          }
+        },
+        {
+          "ad": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.erbakan.edu.tr",
+          "adres": "Yaka Mah. Yeni Meram Cad. Kasım Halife Sok. No: 11 (A Blok) Posta Kodu: 42090 Meram / KONYA",
+          "koordinat": {
+            "lat": "37.8762248",
+            "lon": "32.4313675",
+            "boundingbox": {
+              "south": "37.8749336",
+              "north": "37.8781106",
+              "west": "32.4293025",
+              "east": "32.4332932"
+            },
+            "sorgu": "NECMETTİN ERBAKAN ÜNİVERSİTESİ, Konya, Türkiye"
+          }
+        },
+        {
+          "ad": "SELÇUK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.selcuk.edu.tr/",
+          "adres": "Alaaddin Keykubat Kampüsü, Akademi Mahallesi, Yeni İstanbul Caddesi No:369/1 42130\nSelçuklu-KONYA",
+          "koordinat": {
+            "lat": "38.0242069",
+            "lon": "32.5057052",
+            "boundingbox": {
+              "south": "38.0075855",
+              "north": "38.0397057",
+              "west": "32.4934479",
+              "east": "32.5172836"
+            },
+            "sorgu": "SELÇUK ÜNİVERSİTESİ, Konya, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kütahya": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://dpu.edu.tr",
+          "adres": "Kütahya Dumlupınar Üniversitesi Evliya Çelebi Yerleşkesi Tavşanlı Yolu 10. km.     KÜTAHYA",
+          "koordinat": {
+            "lat": "39.3924110",
+            "lon": "30.0398533",
+            "boundingbox": {
+              "south": "39.3879477",
+              "north": "39.3968368",
+              "west": "30.0356777",
+              "east": "30.0453456"
+            },
+            "sorgu": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ"
+          }
+        },
+        {
+          "ad": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ksbu.edu.tr/",
+          "adres": "Alipaşa Mahallesi Fatih Sultan Mehmet Bulvarı No./22 Kütahya Merkez",
+          "koordinat": {
+            "lat": "39.3929604",
+            "lon": "30.0373713",
+            "boundingbox": {
+              "south": "39.3921139",
+              "north": "39.3936191",
+              "west": "30.0366484",
+              "east": "30.0380567"
+            },
+            "sorgu": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ, Kütahya, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kırklareli": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KIRKLARELİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.klu.edu.tr/",
+          "adres": "Cumhuriyet Mahallesi Kofcaz Yolu\nKayalı Yerleşkesi Merkez-Kırklareli",
+          "koordinat": {
+            "lat": "41.7924246",
+            "lon": "27.1644688",
+            "boundingbox": {
+              "south": "41.7923746",
+              "north": "41.7924746",
+              "west": "27.1644188",
+              "east": "27.1645188"
+            },
+            "sorgu": "KIRKLARELİ ÜNİVERSİTESİ, Kırklareli, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kırıkkale": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KIRIKKALE ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://kku.edu.tr",
+          "adres": "Kırıkkale Üniversitesi Ankara Yolu 7. Km 71450 Yahşihan/Kırıkkale",
+          "koordinat": {
+            "lat": "39.8767436",
+            "lon": "33.4503660",
+            "boundingbox": {
+              "south": "39.8688432",
+              "north": "39.8890978",
+              "west": "33.4385977",
+              "east": "33.4578472"
+            },
+            "sorgu": "KIRIKKALE ÜNİVERSİTESİ, Kırıkkale, Türkiye"
+          }
+        }
+      ]
+    },
+    "Kırşehir": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.ahievran.edu.tr",
+          "adres": "Bağbaşı Mah. Sahir Kurutluoğlu Cad. No: 100 Merkez/KIRŞEHİR",
+          "koordinat": {
+            "lat": "39.1420384",
+            "lon": "34.1203300",
+            "boundingbox": {
+              "south": "39.1331573",
+              "north": "39.1508354",
+              "west": "34.1062791",
+              "east": "34.1302521"
+            },
+            "sorgu": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ, Kırşehir, Türkiye"
+          }
+        }
+      ]
+    },
+    "Malatya": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "İNÖNÜ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.inonu.edu.tr/",
+          "adres": "İnönü Üniversitesi Kampüsü Elazığ Yolu 15. Km. 44280 MALATYA",
+          "koordinat": {
+            "lat": "38.3277902",
+            "lon": "38.4361843",
+            "boundingbox": {
+              "south": "38.3151053",
+              "north": "38.3449817",
+              "west": "38.4205402",
+              "east": "38.4528693"
+            },
+            "sorgu": "İNÖNÜ ÜNİVERSİTESİ, Malatya, Türkiye"
+          }
+        },
+        {
+          "ad": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.ozal.edu.tr",
+          "adres": "Alacakapı Mahallesi Kırkgöz Caddesi No:70 P.K. 44210 Battalgazi / MALATYA",
+          "koordinat": {
+            "lat": "38.4654282",
+            "lon": "38.3570267",
+            "boundingbox": {
+              "south": "38.4608513",
+              "north": "38.4707445",
+              "west": "38.3536533",
+              "east": "38.3612738"
+            },
+            "sorgu": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ, Malatya, Türkiye"
+          }
+        }
+      ]
+    },
+    "Manisa": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "MANİSA CELÂL BAYAR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.cbu.edu.tr",
+          "adres": "Şehit Prof. Dr. İlhan Varank Kampüsü 45140 - Yunusemre - MANİSA",
+          "koordinat": {
+            "lat": "38.6789982",
+            "lon": "27.3087890",
+            "boundingbox": {
+              "south": "38.6735180",
+              "north": "38.6845135",
+              "west": "27.2992865",
+              "east": "27.3185982"
+            },
+            "sorgu": "MANİSA CELÂL BAYAR ÜNİVERSİTESİ, Manisa, Türkiye"
+          }
+        }
+      ]
+    },
+    "Mardin": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "MARDİN ARTUKLU ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.artuklu.edu.tr/",
+          "adres": "Mardin Artuklu Üniversitesi Yenişehir Yerleşkesi, Diyarbakır Yolu\nYenişehir Mardin",
+          "koordinat": {
+            "lat": "37.3473471",
+            "lon": "40.6428629",
+            "boundingbox": {
+              "south": "37.3368994",
+              "north": "37.3580424",
+              "west": "40.6284287",
+              "east": "40.6612608"
+            },
+            "sorgu": "MARDİN ARTUKLU ÜNİVERSİTESİ, Mardin, Türkiye"
+          }
+        }
+      ]
+    },
+    "Mersin": {
+      "universite_sayisi": 4,
+      "universiteler": [
+        {
+          "ad": "ÇAĞ ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.cag.edu.tr/",
+          "adres": "Adana-Mersin D 400 Karayolu Üzeri 33800 Yenice-Tarsus/MERSİN",
+          "koordinat": {
+            "lat": "36.9760380",
+            "lon": "35.0762106",
+            "boundingbox": {
+              "south": "36.9751540",
+              "north": "36.9769228",
+              "west": "35.0761433",
+              "east": "35.0762885"
+            },
+            "sorgu": "ÇAĞ ÜNİVERSİTESİ, Mersin, Türkiye"
+          }
+        },
+        {
+          "ad": "MERSİN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.mersin.edu.tr/idari/genel-sekreterlik",
+          "adres": "Mersin Üniversitesi Çiftlikköy Kampusu Rektörlük Binası 33343 Yenişehir/MERSİN",
+          "koordinat": {
+            "lat": "36.7860908",
+            "lon": "34.5310788",
+            "boundingbox": {
+              "south": "36.7793993",
+              "north": "36.7932731",
+              "west": "34.5160966",
+              "east": "34.5406134"
+            },
+            "sorgu": "MERSİN ÜNİVERSİTESİ, Mersin, Türkiye"
+          }
+        },
+        {
+          "ad": "TARSUS ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.tarsus.edu.tr",
+          "adres": "Takbaş  Mah. Kartaltepe sokak 33400 Tarsus / MERSİN",
+          "koordinat": {
+            "lat": "36.9530898",
+            "lon": "34.8489571",
+            "boundingbox": {
+              "south": "36.9501627",
+              "north": "36.9559110",
+              "west": "34.8451601",
+              "east": "34.8510334"
+            },
+            "sorgu": "TARSUS ÜNİVERSİTESİ, Mersin, Türkiye"
+          }
+        },
+        {
+          "ad": "TOROS ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.toros.edu.tr",
+          "adres": "Bahçelievler Kampüsü 1857 Sokak No:12 33140 Yenişehir MERSİN",
+          "koordinat": {
+            "lat": "36.7918558",
+            "lon": "34.5951734",
+            "boundingbox": {
+              "south": "36.7913499",
+              "north": "36.7923164",
+              "west": "34.5945188",
+              "east": "34.5958248"
+            },
+            "sorgu": "TOROS ÜNİVERSİTESİ, Mersin, Türkiye"
+          }
+        }
+      ]
+    },
+    "Muğla": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.mu.edu.tr/",
+          "adres": "Muğla Sıtkı Koçman Üniversitesi Rektörlüğü 48000 Menteşe/MUĞLA",
+          "koordinat": {
+            "lat": "37.1670905",
+            "lon": "28.3744845",
+            "boundingbox": {
+              "south": "37.1605980",
+              "north": "37.1732995",
+              "west": "28.3661250",
+              "east": "28.3823077"
+            },
+            "sorgu": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ, Muğla, Türkiye"
+          }
+        }
+      ]
+    },
+    "Muş": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "MUŞ ALPARSLAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.alparslan.edu.tr",
+          "adres": "Muş Alparslan Üniversitesi Kampusu, Rektörlük, Diyarbakır Yolu 7. km 49250- MUŞ",
+          "koordinat": {
+            "lat": "38.7716925",
+            "lon": "41.4243937",
+            "boundingbox": {
+              "south": "38.7653924",
+              "north": "38.7781504",
+              "west": "41.4144719",
+              "east": "41.4337200"
+            },
+            "sorgu": "MUŞ ALPARSLAN ÜNİVERSİTESİ, Muş, Türkiye"
+          }
+        }
+      ]
+    },
+    "Nevşehir": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "KAPADOKYA ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "www.kapadokya.edu.tr",
+          "adres": "Üniversite Meydanı No:2 Mustafapaşa Ürgüp/Nevşehir",
+          "koordinat": {
+            "lat": "38.5845324",
+            "lon": "34.8983551",
+            "boundingbox": {
+              "south": "38.5844160",
+              "north": "38.5847893",
+              "west": "34.8981992",
+              "east": "34.8985600"
+            },
+            "sorgu": "KAPADOKYA ÜNİVERSİTESİ, Nevşehir, Türkiye"
+          }
+        },
+        {
+          "ad": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.nevsehir.edu.tr/",
+          "adres": "Nevşehir Hacı Bektaş Veli Üniversitesi Rektörlüğü \n2000 Evler Mahallesi Zübeyde Hanım Cad. 50300\nNEVŞEHİR",
+          "koordinat": {
+            "lat": "38.6782040",
+            "lon": "34.7369901",
+            "boundingbox": {
+              "south": "38.6707761",
+              "north": "38.6855478",
+              "west": "34.7309689",
+              "east": "34.7502759"
+            },
+            "sorgu": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ, Nevşehir, Türkiye"
+          }
+        }
+      ]
+    },
+    "Niğde": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ohu.edu.tr/",
+          "adres": "Niğde Ömer Halisdemir Üniversitesi Rektörlüğü Rektörlük Binası 2. Kat Merkez Yerleşke Bor Yolu Üzeri 51240 Merkez/NİĞDE",
+          "koordinat": {
+            "lat": "37.9382047",
+            "lon": "34.6244325",
+            "boundingbox": {
+              "south": "37.9294593",
+              "north": "37.9470517",
+              "west": "34.6116405",
+              "east": "34.6360938"
+            },
+            "sorgu": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ"
+          }
+        }
+      ]
+    },
+    "Ordu": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ORDU ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.odu.edu.tr",
+          "adres": "Cumhuriyet Yerleşkesi 52200 Altınordu/ORDU",
+          "koordinat": {
+            "lat": "40.9740590",
+            "lon": "37.9705947",
+            "boundingbox": {
+              "south": "40.9714569",
+              "north": "40.9767095",
+              "west": "37.9666555",
+              "east": "37.9746168"
+            },
+            "sorgu": "ORDU ÜNİVERSİTESİ, Ordu, Türkiye"
+          }
+        }
+      ]
+    },
+    "Osmaniye": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.osmaniye.edu.tr",
+          "adres": "Karacaoğlan Yerleşkesi 80000\nMerkez/OSMANİYE",
+          "koordinat": {
+            "lat": "37.0410588",
+            "lon": "36.2210260",
+            "boundingbox": {
+              "south": "37.0368918",
+              "north": "37.0452951",
+              "west": "36.2145738",
+              "east": "36.2261029"
+            },
+            "sorgu": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ, Osmaniye, Türkiye"
+          }
+        }
+      ]
+    },
+    "Rize": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "erdogan.edu.tr",
+          "adres": "Recep Tayyip Erdoğan Üniversitesi Zihni Derin Yerleşkesi, Fener Mah. 53100 RİZE",
+          "koordinat": {
+            "lat": "41.0374977",
+            "lon": "40.4931063",
+            "boundingbox": {
+              "south": "41.0362135",
+              "north": "41.0385861",
+              "west": "40.4911424",
+              "east": "40.4951615"
+            },
+            "sorgu": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ, Rize, Türkiye"
+          }
+        }
+      ]
+    },
+    "Sakarya": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.subu.edu.tr",
+          "adres": "Sakarya uygulamalı bilimler üniversitesi Esentepe Kampüsü Serdivan /Sakarya",
+          "koordinat": {
+            "lat": "41.0262178",
+            "lon": "30.3022205",
+            "boundingbox": {
+              "south": "41.0257089",
+              "north": "41.0268845",
+              "west": "30.3013573",
+              "east": "30.3030873"
+            },
+            "sorgu": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ, Sakarya, Türkiye"
+          }
+        },
+        {
+          "ad": "SAKARYA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.sakarya.edu.tr",
+          "adres": "Sakarya Üniversitesi Esentepe Kampüsü 54187 Serdivan / SAKARYA",
+          "koordinat": {
+            "lat": "40.7421340",
+            "lon": "30.3310070",
+            "boundingbox": {
+              "south": "40.7357405",
+              "north": "40.7484387",
+              "west": "30.3215970",
+              "east": "30.3412494"
+            },
+            "sorgu": "SAKARYA ÜNİVERSİTESİ, Sakarya, Türkiye"
+          }
+        }
+      ]
+    },
+    "Samsun": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.omu.edu.tr/",
+          "adres": "Ondokuz Mayıs Üniversitesi Rektörlük Binası \r\nKurupelit Kampüsü, 55139 Atakum / SAMSUN",
+          "koordinat": {
+            "lat": "41.3682047",
+            "lon": "36.1980326",
+            "boundingbox": {
+              "south": "41.3586704",
+              "north": "41.3782637",
+              "west": "36.1737594",
+              "east": "36.2229645"
+            },
+            "sorgu": "ONDOKUZ MAYIS ÜNİVERSİTESİ, Samsun, Türkiye"
+          }
+        },
+        {
+          "ad": "SAMSUN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.samsun.edu.tr",
+          "adres": "Gürgenyatak Mahallesi Canik/SAMSUN",
+          "koordinat": {
+            "lat": "41.2315013",
+            "lon": "36.3697303",
+            "boundingbox": {
+              "south": "41.2293872",
+              "north": "41.2345848",
+              "west": "36.3679957",
+              "east": "36.3720045"
+            },
+            "sorgu": "SAMSUN ÜNİVERSİTESİ, Samsun, Türkiye"
+          }
+        }
+      ]
+    },
+    "Siirt": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "SİİRT ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://siirt.edu.tr",
+          "adres": "Kezer Yerleşkesi Veysel Karani Mah. Üniversite Cad. No:1 56100 Merkez/SİİRT",
+          "koordinat": {
+            "lat": "37.9360675",
+            "lon": "41.9406919",
+            "boundingbox": {
+              "south": "37.9351985",
+              "north": "37.9370999",
+              "west": "41.9391814",
+              "east": "41.9422021"
+            },
+            "sorgu": "SİİRT ÜNİVERSİTESİ, Siirt, Türkiye"
+          }
+        }
+      ]
+    },
+    "Sinop": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "SİNOP ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.sinop.edu.tr",
+          "adres": "Korucuk Köyü Trafo Mahallesi No:36  57000 ? SİNOP",
+          "koordinat": {
+            "lat": "42.0096692",
+            "lon": "35.0724083",
+            "boundingbox": {
+              "south": "42.0074812",
+              "north": "42.0118849",
+              "west": "35.0668649",
+              "east": "35.0778942"
+            },
+            "sorgu": "SİNOP ÜNİVERSİTESİ, Sinop, Türkiye"
+          }
+        }
+      ]
+    },
+    "Sivas": {
+      "universite_sayisi": 2,
+      "universiteler": [
+        {
+          "ad": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.sivas.edu.tr/",
+          "adres": "Gültepe Mahallesi Mecnun Otyakmaz Caddesi No:1 Merkez/Sivas",
+          "koordinat": {
+            "lat": "39.7256460",
+            "lon": "36.9885157",
+            "boundingbox": {
+              "south": "39.7244346",
+              "north": "39.7268676",
+              "west": "36.9865155",
+              "east": "36.9909223"
+            },
+            "sorgu": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ, Sivas, Türkiye"
+          }
+        },
+        {
+          "ad": "SİVAS CUMHURİYET ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.cumhuriyet.edu.tr",
+          "adres": "Cumhuriyet Üniversitesi, Yenişehşr Mah. Kayseri Caddesi 58140 Kampüs SİVAS",
+          "koordinat": {
+            "lat": "39.7064855",
+            "lon": "37.0265587",
+            "boundingbox": {
+              "south": "39.6973968",
+              "north": "39.7152139",
+              "west": "37.0086475",
+              "east": "37.0464502"
+            },
+            "sorgu": "SİVAS CUMHURİYET ÜNİVERSİTESİ, Sivas, Türkiye"
+          }
+        }
+      ]
+    },
+    "Tekirdağ": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.nku.edu.tr",
+          "adres": "Namık Kemal Mah. Kampüs Cad. No:1 Merkez-TEKİRDAĞ",
+          "koordinat": {
+            "lat": "40.9952395",
+            "lon": "27.5895882",
+            "boundingbox": {
+              "south": "40.9874631",
+              "north": "41.0027844",
+              "west": "27.5771693",
+              "east": "27.6030214"
+            },
+            "sorgu": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ, Tekirdağ, Türkiye"
+          }
+        }
+      ]
+    },
+    "Tokat": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "TOKAT GAZİOSMANPAŞA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.gop.edu.tr",
+          "adres": "Gaziosmanpaşa Üniversitesi Rektörlüğü Taşlıçiftlik Yerleşkesi TOKAT",
+          "koordinat": {
+            "lat": "40.3281039",
+            "lon": "36.4806021",
+            "boundingbox": {
+              "south": "40.3216758",
+              "north": "40.3345147",
+              "west": "36.4717027",
+              "east": "36.4902930"
+            },
+            "sorgu": "TOKAT GAZİOSMANPAŞA ÜNİVERSİTESİ"
+          }
+        }
+      ]
+    },
+    "Trabzon": {
+      "universite_sayisi": 3,
+      "universiteler": [
+        {
+          "ad": "AVRASYA ÜNİVERSİTESİ",
+          "tur": "Vakıf",
+          "website": "http://www.avrasya.edu.tr",
+          "adres": "Avrasya Üniversitesi Rektörlüğü\nAdnan Kahvesi Mah. Rize Caddesi\nPelitli/TRABZON",
+          "koordinat": {
+            "lat": "40.9846519",
+            "lon": "39.8271075",
+            "boundingbox": {
+              "south": "40.9837632",
+              "north": "40.9855779",
+              "west": "39.8261005",
+              "east": "39.8283146"
+            },
+            "sorgu": "AVRASYA ÜNİVERSİTESİ, Trabzon, Türkiye"
+          }
+        },
+        {
+          "ad": "KARADENİZ TEKNİK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.ktu.edu.tr",
+          "adres": "Karadeniz Teknik Üniversitesi\n61080 - Trabzon",
+          "koordinat": {
+            "lat": "40.9936415",
+            "lon": "39.7740298",
+            "boundingbox": {
+              "south": "40.9876836",
+              "north": "40.9996203",
+              "west": "39.7638453",
+              "east": "39.7785894"
+            },
+            "sorgu": "KARADENİZ TEKNİK ÜNİVERSİTESİ, Trabzon, Türkiye"
+          }
+        },
+        {
+          "ad": "TRABZON ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.trabzon.edu.tr",
+          "adres": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ\nSöğütlü Mahallesi\nAdnan Kahveci Bulvarı\n61335 – Akçaabat-Trabzon / TÜRKİYE",
+          "koordinat": {
+            "lat": "41.0125185",
+            "lon": "39.6090217",
+            "boundingbox": {
+              "south": "41.0124000",
+              "north": "41.0126369",
+              "west": "39.6086131",
+              "east": "39.6094305"
+            },
+            "sorgu": "TRABZON ÜNİVERSİTESİ, Trabzon, Türkiye"
+          }
+        }
+      ]
+    },
+    "Tunceli": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "MUNZUR ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.munzur.edu.tr",
+          "adres": "Aktuluk Mahallesi Üniversite Yerleşkesi Merkez/TUNCELİ",
+          "koordinat": {
+            "lat": "39.0448528",
+            "lon": "39.5122864",
+            "boundingbox": {
+              "south": "39.0416877",
+              "north": "39.0479211",
+              "west": "39.5055225",
+              "east": "39.5236559"
+            },
+            "sorgu": "MUNZUR ÜNİVERSİTESİ, Tunceli, Türkiye"
+          }
+        }
+      ]
+    },
+    "Uşak": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "UŞAK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.usak.edu.tr",
+          "adres": "Uşak Üniversitesi Rektörlüğü 1 Eylül Kampüsü  64200 - UŞAK",
+          "koordinat": {
+            "lat": "38.6709008",
+            "lon": "29.3275922",
+            "boundingbox": {
+              "south": "38.6706037",
+              "north": "38.6711979",
+              "west": "29.3272485",
+              "east": "29.3279359"
+            },
+            "sorgu": "UŞAK ÜNİVERSİTESİ, Uşak, Türkiye"
+          }
+        }
+      ]
+    },
+    "Van": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "VAN YÜZÜNCÜ YIL ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.yyu.edu.tr/",
+          "adres": "Van Yüzüncü Yıl Üniversitesi Rektörlüğü, 65080, Kampüs / VAN",
+          "koordinat": {
+            "lat": "38.4485009",
+            "lon": "43.3249998",
+            "boundingbox": {
+              "south": "38.4481014",
+              "north": "38.4489069",
+              "west": "43.3240618",
+              "east": "43.3252774"
+            },
+            "sorgu": "VAN YÜZÜNCÜ YIL ÜNİVERSİTESİ"
+          }
+        }
+      ]
+    },
+    "Yalova": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "YALOVA ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.yalova.edu.tr/rektorluk",
+          "adres": "Çınarcık Yolu 2.km Merkez Kampüsü Yalova",
+          "koordinat": {
+            "lat": "40.6510457",
+            "lon": "29.2230100",
+            "boundingbox": {
+              "south": "40.6496455",
+              "north": "40.6514190",
+              "west": "29.2184571",
+              "east": "29.2273495"
+            },
+            "sorgu": "YALOVA ÜNİVERSİTESİ, Yalova, Türkiye"
+          }
+        }
+      ]
+    },
+    "Yozgat": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "YOZGAT BOZOK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.bozok.edu.tr/",
+          "adres": "Medrese Mahallesi Adnan Menderes Bulvarı No:118 66200 Yozgat",
+          "koordinat": {
+            "lat": "39.7750582",
+            "lon": "34.7970764",
+            "boundingbox": {
+              "south": "39.7688188",
+              "north": "39.7823411",
+              "west": "34.7847542",
+              "east": "34.8065904"
+            },
+            "sorgu": "YOZGAT BOZOK ÜNİVERSİTESİ, Yozgat, Türkiye"
+          }
+        }
+      ]
+    },
+    "Zonguldak": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "https://www.beun.edu.tr",
+          "adres": "Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü\nİncivez-ZONGULDAK",
+          "koordinat": {
+            "lat": "41.4528917",
+            "lon": "31.7613887",
+            "boundingbox": {
+              "south": "41.4522879",
+              "north": "41.4535415",
+              "west": "31.7611000",
+              "east": "31.7615564"
+            },
+            "sorgu": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ, Zonguldak, Türkiye"
+          }
+        }
+      ]
+    },
+    "Çanakkale": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.comu.edu.tr",
+          "adres": "Çanakkale Onsekiz Mart Üniversitesi, Terzioğlu Kampüsü, Rektörlük Binası , A Blok  Merkez/ÇANAKKALE",
+          "koordinat": {
+            "lat": "40.1120066",
+            "lon": "26.4214648",
+            "boundingbox": {
+              "south": "40.1023059",
+              "north": "40.1207805",
+              "west": "26.4087984",
+              "east": "26.4388109"
+            },
+            "sorgu": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ, Çanakkale, Türkiye"
+          }
+        }
+      ]
+    },
+    "Çankırı": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "www.karatekin.edu.tr",
+          "adres": "Uluyazı Kampüsü Binası / Çankırı",
+          "koordinat": {
+            "lat": "40.6225259",
+            "lon": "33.6192821",
+            "boundingbox": {
+              "south": "40.6172914",
+              "north": "40.6270496",
+              "west": "33.6118229",
+              "east": "33.6263600"
+            },
+            "sorgu": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ, Çankırı, Türkiye"
+          }
+        }
+      ]
+    },
+    "Çorum": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "HİTİT ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.hitit.edu.tr/",
+          "adres": "Hitit Üniversitesi Kuzey Kampüsü Çevre Yolu Bulvarı PK:19030 ÇORUM",
+          "koordinat": {
+            "lat": "40.5718837",
+            "lon": "34.9839750",
+            "boundingbox": {
+              "south": "40.5677851",
+              "north": "40.5760509",
+              "west": "34.9762435",
+              "east": "34.9868376"
+            },
+            "sorgu": "HİTİT ÜNİVERSİTESİ, Çorum, Türkiye"
+          }
+        }
+      ]
+    },
+    "Şanlıurfa": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "HARRAN ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.harran.edu.tr/",
+          "adres": "Harran Üniversitesi Rektörlüğü Osmanbey Kampüsü Şanlıurfa",
+          "koordinat": {
+            "lat": "37.1555175",
+            "lon": "38.7967781",
+            "boundingbox": {
+              "south": "37.1512969",
+              "north": "37.1595083",
+              "west": "38.7951195",
+              "east": "38.7979767"
+            },
+            "sorgu": "HARRAN ÜNİVERSİTESİ, Şanlıurfa, Türkiye"
+          }
+        }
+      ]
+    },
+    "Şırnak": {
+      "universite_sayisi": 1,
+      "universiteler": [
+        {
+          "ad": "ŞIRNAK ÜNİVERSİTESİ",
+          "tur": "Devlet",
+          "website": "http://www.sirnak.edu.tr",
+          "adres": "Yeni Mahalle Cizre Caddesi Mehmet Emin Acar Kampüsü\n73000 Şırnak - Türkiye",
+          "koordinat": {
+            "lat": "37.5025707",
+            "lon": "42.4265426",
+            "boundingbox": {
+              "south": "37.4975913",
+              "north": "37.5076711",
+              "west": "42.4229830",
+              "east": "42.4346453"
+            },
+            "sorgu": "ŞIRNAK ÜNİVERSİTESİ, Şırnak, Türkiye"
+          }
+        }
+      ]
+    }
+  }
+}
